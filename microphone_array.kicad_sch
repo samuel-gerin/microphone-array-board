@@ -5,6 +5,301 @@
 	(uuid "dd6b2c9d-dd43-4f6f-b08d-d875621ae660")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Sensor_Audio:IM69D130"
 			(pin_names
 				(offset 0.254)
@@ -222,190 +517,460 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+3.3V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3.3V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3.3V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3.3V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
-	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 185.42 57.15 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "198f7f1f-2084-439a-8f59-bb71aebe80ea")
-		(property "Reference" "MK5"
-			(at 176.53 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
+	(rectangle
+		(start 149.225 65.786)
+		(end 207.645 84.074)
+		(stroke
+			(width 1.27)
+			(type solid)
+			(color 132 132 132 1)
 		)
-		(property "Value" "IM69D130"
-			(at 176.53 58.4199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
+		(fill
+			(type none)
 		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 203.2 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 185.42 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 185.42 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a2a2fe84-bf5b-4b1d-989b-b659023946be")
-		)
-		(pin "5"
-			(uuid "337ea948-9d7c-4efd-9bb3-1c3e4780ce27")
-		)
-		(pin "2"
-			(uuid "38a09773-3918-4c16-83cb-85bfcc42d563")
-		)
-		(pin "3"
-			(uuid "24c39261-fe6e-45d4-8d0d-10379197d8f2")
-		)
-		(pin "4"
-			(uuid "f1705231-1ed0-4305-b546-88bbcaadb2d4")
-		)
-		(instances
-			(project "microphone_array_board_v1.0"
-				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK5")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "719ff030-06a3-48df-8519-2b0953579daa")
 	)
-	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 185.42 107.95 0)
-		(unit 1)
-		(body_style 1)
+	(rectangle
+		(start 141.605 18.796)
+		(end 192.405 37.084)
+		(stroke
+			(width 1.27)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "dbe18de4-e2d2-47d7-8067-20dc598eed97")
+	)
+	(text "LAYOUT NOTE:\nThe capacitor should be placed \nas close to VDD as possible.\np. 10"
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1e744aeb-2401-4db3-acac-dfc5b2c7a586")
-		(property "Reference" "MK7"
-			(at 176.53 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+		(at 143.51 27.94 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.2381)
+				(color 0 0 255 1)
 			)
+			(justify left)
 		)
-		(property "Value" "IM69D130"
-			(at 176.53 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
+		(uuid "90bb68ec-95a1-4714-a471-a70cbdc2894f")
+	)
+	(text "DESIGN NOTE:\nA termination resistor of about 100Ω \nmay be added to reduce the ringing \nand overshoot on the output\nsignal. p. 10"
+		(exclude_from_sim no)
+		(at 151.13 74.93 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.2381)
+				(color 0 0 0 1)
 			)
+			(justify left)
 		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 203.2 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
+		(uuid "c5263567-8e3b-4776-875f-b1d3a4d73c21")
+	)
+	(junction
+		(at 119.38 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8ab0474b-ab95-44f6-8406-e6a487c1df1c")
+	)
+	(wire
+		(pts
+			(xy 129.54 59.69) (xy 130.81 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19046f1c-ae96-4748-81e8-ac7f7ec8a4e7")
+	)
+	(polyline
+		(pts
+			(xy 142.24 38.1) (xy 125.73 43.18)
+		)
+		(stroke
+			(width 0.254)
+			(type dot)
+			(color 0 0 255 1)
+		)
+		(uuid "42c09e85-35f6-4802-b976-9ea35d23fc8b")
+	)
+	(wire
+		(pts
+			(xy 128.27 45.72) (xy 128.27 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6509fd31-eff3-43cc-977b-f447b62527c3")
+	)
+	(wire
+		(pts
+			(xy 119.38 64.77) (xy 119.38 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "660b6b05-882a-474a-8ced-09bb9cddc2c1")
+	)
+	(wire
+		(pts
+			(xy 119.38 39.37) (xy 119.38 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67fe79e6-cc00-4a2b-acef-7da5dda62d90")
+	)
+	(wire
+		(pts
+			(xy 129.54 57.15) (xy 140.97 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698509c5-104c-4ed0-a2a4-d8e939255b80")
+	)
+	(polyline
+		(pts
+			(xy 137.16 62.23) (xy 148.59 74.93)
+		)
+		(stroke
+			(width 0.254)
+			(type dot)
+			(color 132 132 132 1)
+		)
+		(uuid "7aa91c75-a87f-4946-aedc-d088c9db9684")
+	)
+	(wire
+		(pts
+			(xy 129.54 54.61) (xy 140.97 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c288a2a0-ee93-47fd-b811-9cbf982cfac9")
+	)
+	(wire
+		(pts
+			(xy 119.38 44.45) (xy 119.38 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc208537-bc6a-4ff2-b895-6ff12609e68c")
+	)
+	(wire
+		(pts
+			(xy 138.43 59.69) (xy 140.97 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6e6fb1d-6473-405f-8405-9541cddc85ed")
+	)
+	(wire
+		(pts
+			(xy 128.27 44.45) (xy 127 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f26acd8a-d871-4d2f-9431-2c5834b91d9a")
+	)
+	(label "MIC1_CLK_IN"
+		(at 140.97 57.15 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left bottom)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 185.42 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "29144d23-1c7a-491d-9b08-3eb1c9bf6fe4")
+	)
+	(label "MIC1_CLK_SEL"
+		(at 140.97 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left bottom)
 		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 185.42 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "98b28a7f-cf88-4002-b32d-907722af2f82")
+	)
+	(label "MIC1_DATA"
+		(at 140.97 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left bottom)
 		)
-		(pin "1"
-			(uuid "5f6604be-ad3b-47ad-a838-dc17861441b4")
-		)
-		(pin "5"
-			(uuid "cd115e8d-881e-46a9-9425-f9ec393b1f4a")
-		)
-		(pin "2"
-			(uuid "03fc12e3-b7c1-4620-b214-8e548e0b2d3c")
-		)
-		(pin "3"
-			(uuid "3422da28-7a1d-4048-997c-dc126ae34d0a")
-		)
-		(pin "4"
-			(uuid "dc4ce6ce-3b2c-446e-b4ae-37fd7367d63a")
-		)
-		(instances
-			(project "microphone_array_board_v1.0"
-				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK7")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "a6e3bc16-5d3e-4cc1-8822-a1fe589bd1dc")
 	)
 	(symbol
 		(lib_id "Sensor_Audio:IM69D130")
@@ -500,8 +1065,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 185.42 83.82 0)
+		(lib_id "power:GND")
+		(at 119.38 66.04 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -510,43 +1075,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "64fc2796-fb0d-47c5-9224-dda31ad287ca")
-		(property "Reference" "MK6"
-			(at 176.53 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "IM69D130"
-			(at 176.53 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 203.2 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 185.42 83.82 0)
+		(uuid "41003ecf-d9f8-4cc8-ac88-1dfc9d75b823")
+		(property "Reference" "#PWR01"
+			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -556,8 +1087,41 @@
 				)
 			)
 		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 185.42 83.82 0)
+		(property "Value" "GND"
+			(at 119.38 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 119.38 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -568,32 +1132,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "da30eee4-779b-4f17-9f4d-91cec45d1af1")
-		)
-		(pin "5"
-			(uuid "c31208bb-ed3b-4eaf-84e7-bd642c4cd8e1")
-		)
-		(pin "2"
-			(uuid "ef2b4ace-a83a-4b76-808f-079eb5f36ebf")
-		)
-		(pin "3"
-			(uuid "fad218f3-8671-4138-a0f8-457bb7f22358")
-		)
-		(pin "4"
-			(uuid "d0a5e74f-df9e-4e07-a959-f612841d8168")
+			(uuid "17645cd8-361d-48d9-9ef1-345611edd948")
 		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK6")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 118.11 107.95 0)
+		(lib_id "power:GND")
+		(at 128.27 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -602,43 +1154,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "8991081d-1844-46d4-a3bb-dc3ee61fde48")
-		(property "Reference" "MK3"
-			(at 109.22 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "IM69D130"
-			(at 109.22 109.2199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 135.89 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 118.11 107.95 0)
+		(uuid "4a6a0c9e-06d6-42f5-a3ed-e342617ede46")
+		(property "Reference" "#PWR02"
+			(at 128.27 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -648,8 +1166,41 @@
 				)
 			)
 		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 118.11 107.95 0)
+		(property "Value" "GND"
+			(at 128.27 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -660,32 +1211,20 @@
 			)
 		)
 		(pin "1"
-			(uuid "62e28808-78a0-431a-b718-357d28123291")
-		)
-		(pin "5"
-			(uuid "5dcb3cda-b930-4c54-b340-c0785da8bc72")
-		)
-		(pin "2"
-			(uuid "6bce9eb8-67fe-4584-b92b-d538e5cae576")
-		)
-		(pin "3"
-			(uuid "61495d3e-001e-48a0-a64a-6ced2bb3b85d")
-		)
-		(pin "4"
-			(uuid "30a4f930-9481-4a7b-a9bc-2e4a6a71a000")
+			(uuid "953fcc56-712c-48f3-9151-2767f30f4cc7")
 		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK3")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 118.11 134.62 0)
+		(lib_id "Device:C")
+		(at 123.19 44.45 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -693,44 +1232,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "937b7fb3-8574-440d-862a-10e36dc71e11")
-		(property "Reference" "MK4"
-			(at 109.22 133.3499 0)
+		(uuid "8b93f4a0-7223-4ef1-938e-6a57f5492409")
+		(property "Reference" "C1"
+			(at 123.19 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "IM69D130"
-			(at 109.22 135.8899 0)
+		(property "Value" "100n"
+			(at 123.19 48.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 135.89 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 118.11 134.62 0)
+		(property "Footprint" "mic_array:LQFP-48_L7.0-W7.0-P0.50-LS9.0-TL"
+			(at 119.38 45.4152 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -740,8 +1264,8 @@
 				)
 			)
 		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 118.11 134.62 0)
+		(property "Datasheet" ""
+			(at 123.19 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -751,33 +1275,35 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "acc7be99-7cf7-4b9d-96fb-2605e8ea495a")
-		)
-		(pin "5"
-			(uuid "0677f54e-9ace-4675-8b42-c2b5cfc565f1")
+		(property "Description" "Unpolarized capacitor"
+			(at 123.19 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
 		)
 		(pin "2"
-			(uuid "105d45a9-37e2-4be6-b5d9-5719d770fe03")
+			(uuid "f1db9ef1-bed9-4479-a91c-7a270c12dddc")
 		)
-		(pin "3"
-			(uuid "9d5799ac-983f-4536-ab85-0ad9d74d0e4e")
-		)
-		(pin "4"
-			(uuid "5546e140-b346-417d-8548-ac4eee48b8a2")
+		(pin "1"
+			(uuid "0462c372-a113-475d-aa8d-31145f568d6d")
 		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK4")
+					(reference "C1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 119.38 82.55 0)
+		(lib_id "Device:R")
+		(at 134.62 59.69 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -785,44 +1311,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9ebb3fbd-fd1b-4e0f-855b-104f49205031")
-		(property "Reference" "MK2"
-			(at 110.49 81.2799 0)
+		(uuid "8c2e25b9-0dfa-4924-aa72-ba568f64783c")
+		(property "Reference" "R1"
+			(at 132.588 61.976 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "IM69D130"
-			(at 110.49 83.8199 0)
+		(property "Value" "100"
+			(at 137.16 61.976 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 137.16 90.17 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 119.38 82.55 0)
+		(property "Footprint" ""
+			(at 134.62 61.468 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -832,8 +1343,19 @@
 				)
 			)
 		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 119.38 82.55 0)
+		(property "Datasheet" ""
+			(at 134.62 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 134.62 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -844,32 +1366,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "49463c1a-a50c-4a6b-a7b1-af568377fc6d")
-		)
-		(pin "5"
-			(uuid "0d71a55e-7401-4298-af0e-d99c76163e0f")
+			(uuid "195baecd-8a86-4836-91ff-f7d7f068e387")
 		)
 		(pin "2"
-			(uuid "ea65205f-5dcd-4402-a315-c0b484eb0d43")
-		)
-		(pin "3"
-			(uuid "b53bd9de-490a-40a7-9509-cdf4c6d7b6a3")
-		)
-		(pin "4"
-			(uuid "61139d3b-3829-43c2-94c3-8f61bbf36edc")
+			(uuid "6d6735b6-1c57-46f0-9649-489df57a6ce6")
 		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK2")
+					(reference "R1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Audio:IM69D130")
-		(at 185.42 134.62 0)
+		(lib_id "power:+3.3V")
+		(at 119.38 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -878,43 +1391,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b58c21a2-7af6-49b3-b75c-b7f27a305158")
-		(property "Reference" "MK8"
-			(at 176.53 133.3499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "IM69D130"
-			(at 176.53 135.8899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Sensor_Audio:Infineon_PG-LLGA-5-1"
-			(at 203.2 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IM69D130-DS-v01_00-EN.pdf?fileId=5546d462602a9dc801607a0e46511a2e"
-			(at 185.42 134.62 0)
+		(uuid "9ed30d41-b21c-48e8-a701-e43603cf1a50")
+		(property "Reference" "#PWR03"
+			(at 119.38 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -924,8 +1403,40 @@
 				)
 			)
 		)
-		(property "Description" "High performance digital XENSIV MEMS microphone, -36 dBFS Sensitivity, LLGA-5"
-			(at 185.42 134.62 0)
+		(property "Value" "+3.3V"
+			(at 119.38 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 119.38 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -936,24 +1447,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "fbe8b184-0cb5-416a-841a-d157e9fe634f")
-		)
-		(pin "5"
-			(uuid "91ee2292-e5dd-4fea-bdea-f329b32e562a")
-		)
-		(pin "2"
-			(uuid "70bccd6d-403c-4f76-bcd6-ee4c4eab60b5")
-		)
-		(pin "3"
-			(uuid "b2ecec5b-63c7-48b5-87d1-4c59bc917353")
-		)
-		(pin "4"
-			(uuid "283b0bed-cabd-4b44-a052-900f33c74ba3")
+			(uuid "228d7e00-a965-4455-8e41-af67c10f36fb")
 		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
-					(reference "MK8")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
