@@ -429,7 +429,7 @@
         "uuid": "bc260555-0949-4146-9102-36c76c32e8e0"
       }
     ],
-    "used_designators": "R1,C1,U1-2,MK1-8,#PWR1-3",
+    "used_designators": "R1-2,C1-2,U1-2,MK1-8,#PWR1-8",
     "variants": []
   },
   "sheets": [
