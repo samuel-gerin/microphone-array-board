@@ -429,7 +429,7 @@
         "uuid": "bc260555-0949-4146-9102-36c76c32e8e0"
       }
     ],
-    "used_designators": "R1-8,C1-49,U1-2,MK1-8,#PWR1-47",
+    "used_designators": "SW1,TP1,R1-15,D1,C1-49,U1-2,MK1-8,#PWR1-57",
     "variants": []
   },
   "sheets": [
@@ -439,7 +439,7 @@
     ],
     [
       "9ce6ed8a-a8d7-47dd-9a41-5ca48689669e",
-      "FPGA Banks"
+      "FPGA Banks - Config"
     ],
     [
       "37bfd1df-9c79-49a6-b7e3-df166e8562bf",
@@ -456,10 +456,6 @@
     [
       "dcf06cfd-6589-4265-8cb5-6d7c797a7146",
       "FPGA Power"
-    ],
-    [
-      "644b2213-26a9-4bfb-acb2-8f8431773b30",
-      "FPGA Config"
     ]
   ],
   "text_variables": {},

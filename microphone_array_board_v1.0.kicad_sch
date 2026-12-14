@@ -317,52 +317,6 @@
 		)
 	)
 	(sheet
-		(at 172.72 62.23)
-		(size 33.02 21.59)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "644b2213-26a9-4bfb-acb2-8f8431773b30")
-		(property "Sheetname" "FPGA Config"
-			(at 172.72 61.5184 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "fpga_config.kicad_sch"
-			(at 172.72 84.4046 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "microphone_array_board_v1.0"
-				(path "/bc260555-0949-4146-9102-36c76c32e8e0"
-					(page "7")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 128.27 95.25)
 		(size 33.02 21.59)
 		(exclude_from_sim no)
@@ -378,7 +332,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "9ce6ed8a-a8d7-47dd-9a41-5ca48689669e")
-		(property "Sheetname" "FPGA Banks"
+		(property "Sheetname" "FPGA Banks - Config"
 			(at 128.27 94.5384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -389,7 +343,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "fpga_banks.kicad_sch"
+		(property "Sheetfile" "fpga_banks_config.kicad_sch"
 			(at 128.27 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)

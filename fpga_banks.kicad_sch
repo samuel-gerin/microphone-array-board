@@ -4210,8 +4210,8 @@
 		)
 	)
 	(rectangle
-		(start 50.419 80.264)
-		(end 112.649 94.234)
+		(start 25.019 34.544)
+		(end 87.249 48.514)
 		(stroke
 			(width 1.27)
 			(type solid)
@@ -4224,7 +4224,7 @@
 	)
 	(text "DESIGN NOTE:\nPUDC_B : Do not allow this pin to float \nbefore and during configuration."
 		(exclude_from_sim no)
-		(at 52.07 87.63 0)
+		(at 26.67 41.91 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -4235,9 +4235,69 @@
 		)
 		(uuid "75f594e3-fe5f-4c29-ac6a-bd5d70f68048")
 	)
+	(wire
+		(pts
+			(xy 128.27 68.58) (xy 161.29 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "848e793a-dbe1-49d5-a33c-9f3bc4ebe989")
+	)
+	(wire
+		(pts
+			(xy 128.27 58.42) (xy 161.29 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3a2e6a9-4ac9-4f60-8358-9ada456b137f")
+	)
+	(wire
+		(pts
+			(xy 128.27 55.88) (xy 161.29 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de5d1a29-bcb9-47e0-ace3-ad45a4c1d8fa")
+	)
+	(label "MODE0"
+		(at 128.27 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c3cbab4-f47c-483e-bf85-dd556e082283")
+	)
+	(label "MODE2"
+		(at 128.27 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3d556aa-15bc-44b1-ae7d-e0e1683fc0f0")
+	)
+	(label "MODE1"
+		(at 128.27 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fbd42479-e9f4-404c-84ee-a4afe515fbbc")
+	)
 	(symbol
 		(lib_id "jlcpcb:XC7S25-2CSGA225I")
-		(at 196.85 140.97 0)
+		(at 210.82 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4248,7 +4308,7 @@
 		(fields_autoplaced yes)
 		(uuid "39d8c2c6-69ef-4063-bd46-385f9f8a8a50")
 		(property "Reference" "U1"
-			(at 196.85 26.67 0)
+			(at 210.82 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4258,7 +4318,7 @@
 			)
 		)
 		(property "Value" "XC7S25-2CSGA225I"
-			(at 196.85 29.21 0)
+			(at 210.82 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4268,7 +4328,7 @@
 			)
 		)
 		(property "Footprint" "mic_array:CSBGA-225_L13.0-W13.0-R15-C15-P0.80-BL"
-			(at 196.85 148.59 0)
+			(at 210.82 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4279,7 +4339,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C1521711.pdf"
-			(at 196.85 151.13 0)
+			(at 210.82 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4290,7 +4350,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 196.85 140.97 0)
+			(at 210.82 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4301,7 +4361,7 @@
 			)
 		)
 		(property "Manufacturer" "AMD/XILINX(赛灵思)"
-			(at 196.85 153.67 0)
+			(at 210.82 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4312,7 +4372,7 @@
 			)
 		)
 		(property "MPN" "XC7S25-2CSGA225I"
-			(at 196.85 156.21 0)
+			(at 210.82 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4323,7 +4383,7 @@
 			)
 		)
 		(property "LCSC Part" "C1521711"
-			(at 196.85 158.75 0)
+			(at 210.82 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
