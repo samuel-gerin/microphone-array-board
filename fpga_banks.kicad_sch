@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "374c6e9f-a99a-4729-8067-d057de530973")
-	(paper "A2")
+	(paper "A3")
 	(lib_symbols
 		(symbol "jlcpcb:XC7S25-2CSGA225I"
 			(exclude_from_sim no)
@@ -4209,9 +4209,35 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 50.419 80.264)
+		(end 112.649 94.234)
+		(stroke
+			(width 1.27)
+			(type solid)
+			(color 255 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "23977cf5-7c61-4cd7-a720-91943559b860")
+	)
+	(text "DESIGN NOTE:\nPUDC_B : Do not allow this pin to float \nbefore and during configuration."
+		(exclude_from_sim no)
+		(at 52.07 87.63 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.2381)
+				(color 255 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "75f594e3-fe5f-4c29-ac6a-bd5d70f68048")
+	)
 	(symbol
 		(lib_id "jlcpcb:XC7S25-2CSGA225I")
-		(at 273.05 187.96 0)
+		(at 196.85 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4222,7 +4248,7 @@
 		(fields_autoplaced yes)
 		(uuid "39d8c2c6-69ef-4063-bd46-385f9f8a8a50")
 		(property "Reference" "U1"
-			(at 273.05 73.66 0)
+			(at 196.85 26.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4232,7 +4258,7 @@
 			)
 		)
 		(property "Value" "XC7S25-2CSGA225I"
-			(at 273.05 76.2 0)
+			(at 196.85 29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4242,7 +4268,7 @@
 			)
 		)
 		(property "Footprint" "mic_array:CSBGA-225_L13.0-W13.0-R15-C15-P0.80-BL"
-			(at 273.05 195.58 0)
+			(at 196.85 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4253,7 +4279,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C1521711.pdf"
-			(at 273.05 198.12 0)
+			(at 196.85 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4264,7 +4290,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 273.05 187.96 0)
+			(at 196.85 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4275,7 +4301,7 @@
 			)
 		)
 		(property "Manufacturer" "AMD/XILINX(赛灵思)"
-			(at 273.05 200.66 0)
+			(at 196.85 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4286,7 +4312,7 @@
 			)
 		)
 		(property "MPN" "XC7S25-2CSGA225I"
-			(at 273.05 203.2 0)
+			(at 196.85 156.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4297,7 +4323,7 @@
 			)
 		)
 		(property "LCSC Part" "C1521711"
-			(at 273.05 205.74 0)
+			(at 196.85 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
