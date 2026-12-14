@@ -511,6 +511,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -1006,6 +1161,279 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "jlcpcb:MX25L3233FM2I-08G"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MX25L3233FM2I-08G"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/_Macronix-MX25L3233FM2I-08G_C190802.html"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "MXIC(旺宏电子)"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "MX25L3233FM2I-08G"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C190802"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "NOR FLASH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MX25L3233FM2I-08G_0_1"
+				(rectangle
+					(start -17.78 6.35)
+					(end 17.78 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -16.51 5.08)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 3.81 0)
+					(length 2.54)
+					(name "~{CS}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 1.27 0)
+					(length 2.54)
+					(name "SO/SIO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 -1.27 0)
+					(length 2.54)
+					(name "~{WP}/SIO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -20.32 -3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 -3.81 180)
+					(length 2.54)
+					(name "SI/SIO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 -1.27 180)
+					(length 2.54)
+					(name "SCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 1.27 180)
+					(length 2.54)
+					(name "~{HOLD}/SIO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 3.81 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5640,6 +6068,12 @@
 		(uuid "b4698de2-4f87-4d43-a6c4-aaf182f4f511")
 	)
 	(junction
+		(at 368.3 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1f8ab69-ad79-4ecd-976c-3cfe660219d4")
+	)
+	(junction
 		(at 318.77 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5671,7 +6105,37 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 88.9) (xy 161.29 88.9)
+			(xy 312.42 130.81) (xy 306.07 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0194c6b8-b93e-45c3-99a8-8a5bbc85f0b8")
+	)
+	(wire
+		(pts
+			(xy 325.12 133.35) (xy 322.58 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d710b17-74e6-4e7b-ae43-3b1ed506f8b6")
+	)
+	(wire
+		(pts
+			(xy 325.12 130.81) (xy 320.04 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18821bf3-32ea-4862-995a-7aad4b7bab92")
+	)
+	(wire
+		(pts
+			(xy 139.7 88.9) (xy 161.29 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5698,6 +6162,26 @@
 			(type default)
 		)
 		(uuid "2355fcd6-fa44-498f-b0b1-7f5e280ffebd")
+	)
+	(wire
+		(pts
+			(xy 365.76 133.35) (xy 370.84 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25150732-988b-4792-be68-ab69634ea3d1")
+	)
+	(wire
+		(pts
+			(xy 359.41 116.84) (xy 359.41 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25ca6c33-6552-46d9-9c13-6d4250a45b40")
 	)
 	(wire
 		(pts
@@ -5792,6 +6276,16 @@
 	)
 	(wire
 		(pts
+			(xy 325.12 128.27) (xy 320.04 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e18d32e-6c6d-427b-97b9-546402dd1400")
+	)
+	(wire
+		(pts
 			(xy 340.36 90.17) (xy 331.47 90.17)
 		)
 		(stroke
@@ -5832,13 +6326,23 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 86.36) (xy 140.97 86.36)
+			(xy 124.46 86.36) (xy 132.08 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "582075cc-c1ab-42e7-943b-b6d7644893bc")
+	)
+	(wire
+		(pts
+			(xy 378.46 133.35) (xy 384.81 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58c7d2f1-d357-4b8d-9012-d189ca491197")
 	)
 	(wire
 		(pts
@@ -5849,6 +6353,16 @@
 			(type default)
 		)
 		(uuid "5a72d989-c1e8-4be7-986d-f2a35d3696b3")
+	)
+	(wire
+		(pts
+			(xy 312.42 128.27) (xy 306.07 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f070495-6302-47d4-b976-eacc8b431f12")
 	)
 	(polyline
 		(pts
@@ -5870,6 +6384,16 @@
 			(type default)
 		)
 		(uuid "659c9bd2-3943-4973-99a5-0ac5c23b5604")
+	)
+	(wire
+		(pts
+			(xy 368.3 116.84) (xy 368.3 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eec84ad-8115-43ad-b295-0f2425e09020")
 	)
 	(polyline
 		(pts
@@ -5894,7 +6418,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 106.68) (xy 161.29 106.68)
+			(xy 140.97 106.68) (xy 161.29 106.68)
 		)
 		(stroke
 			(width 0)
@@ -5904,7 +6428,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 86.36) (xy 161.29 86.36)
+			(xy 139.7 86.36) (xy 161.29 86.36)
 		)
 		(stroke
 			(width 0)
@@ -5944,6 +6468,16 @@
 	)
 	(wire
 		(pts
+			(xy 365.76 130.81) (xy 384.81 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b6f7992-c4bb-4085-abbe-b19729e3c8ad")
+	)
+	(wire
+		(pts
 			(xy 318.77 90.17) (xy 318.77 92.71)
 		)
 		(stroke
@@ -5961,6 +6495,26 @@
 			(type default)
 		)
 		(uuid "8f3f02ed-250c-49a5-9dca-8b4135932f0f")
+	)
+	(wire
+		(pts
+			(xy 365.76 128.27) (xy 370.84 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ff37a3e-f819-4dda-bba1-9c81f8391e3a")
+	)
+	(wire
+		(pts
+			(xy 322.58 133.35) (xy 322.58 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90d38b80-df87-40f2-bece-56648a137296")
 	)
 	(wire
 		(pts
@@ -6004,7 +6558,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 88.9) (xy 140.97 88.9)
+			(xy 124.46 88.9) (xy 132.08 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6034,6 +6588,26 @@
 	)
 	(wire
 		(pts
+			(xy 378.46 128.27) (xy 384.81 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7bb69f1-30f5-452d-9fb2-c5aa14609aa2")
+	)
+	(wire
+		(pts
+			(xy 367.03 116.84) (xy 368.3 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab9199c8-f5f4-476d-919c-64a63578ca97")
+	)
+	(wire
+		(pts
 			(xy 318.77 85.09) (xy 318.77 87.63)
 		)
 		(stroke
@@ -6051,6 +6625,16 @@
 			(type default)
 		)
 		(uuid "b24abb30-c5d4-4181-bc95-912cae3bfe3f")
+	)
+	(wire
+		(pts
+			(xy 365.76 125.73) (xy 368.3 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7d5393f-de43-4032-8f0f-0b9e79222ed9")
 	)
 	(polyline
 		(pts
@@ -6145,7 +6729,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 106.68) (xy 140.97 106.68)
+			(xy 124.46 106.68) (xy 133.35 106.68)
 		)
 		(stroke
 			(width 0)
@@ -6182,6 +6766,16 @@
 			(type default)
 		)
 		(uuid "f4efda17-8d47-49b4-97a2-c00c3bb2274e")
+	)
+	(wire
+		(pts
+			(xy 368.3 116.84) (xy 368.3 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f58dc072-48a5-468b-ae50-c7bbc5b5ac4e")
 	)
 	(polyline
 		(pts
@@ -7079,6 +7673,16 @@
 		)
 		(uuid "04f200bc-bb3e-47e2-9816-9c8b02715b60")
 	)
+	(label "D03"
+		(at 157.48 88.9 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "080c8e93-2328-432d-ad66-7fa374038291")
+	)
 	(label "TDI"
 		(at 128.27 63.5 0)
 		(effects
@@ -7099,6 +7703,16 @@
 		)
 		(uuid "257a1606-d623-4b89-a74a-7df1fd875401")
 	)
+	(label "D01_DIN"
+		(at 306.07 128.27 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "32b0b01a-a050-4af2-9af5-ce8ac7de5bd8")
+	)
 	(label "PROGRAM_B"
 		(at 76.2 176.53 0)
 		(effects
@@ -7109,6 +7723,16 @@
 		)
 		(uuid "45e0ade7-dd63-4b90-b77e-e0834e16ab23")
 	)
+	(label "D03"
+		(at 384.81 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f85234e-ef93-4b41-9e9d-66e37863e45b")
+	)
 	(label "MODE0"
 		(at 128.27 55.88 0)
 		(effects
@@ -7118,6 +7742,26 @@
 			(justify left bottom)
 		)
 		(uuid "6c3cbab4-f47c-483e-bf85-dd556e082283")
+	)
+	(label "D02"
+		(at 157.48 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "741b7c3b-1d95-4938-8b26-74b345b4054e")
+	)
+	(label "QSPI_SCK"
+		(at 384.81 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "756d6a3e-fbf9-4d95-affa-3b9236d3960a")
 	)
 	(label "TCK"
 		(at 340.36 85.09 180)
@@ -7189,6 +7833,26 @@
 		)
 		(uuid "c19c8e50-9c24-455c-bdc8-33d9bf2cc045")
 	)
+	(label "QSPI_CS"
+		(at 148.59 106.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cbd1154e-01ec-4298-a229-feb1a7208450")
+	)
+	(label "D02"
+		(at 306.07 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "cd550b76-dc00-4e71-bc81-92f48f772833")
+	)
 	(label "D01_DIN"
 		(at 128.27 83.82 0)
 		(effects
@@ -7209,6 +7873,16 @@
 		)
 		(uuid "d4f49f27-f8cd-4200-999c-3e2b49403fc0")
 	)
+	(label "D00_MOSI"
+		(at 384.81 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e065ae3b-97db-4423-988c-687bb1a5699d")
+	)
 	(label "MODE2"
 		(at 128.27 68.58 0)
 		(effects
@@ -7219,7 +7893,7 @@
 		)
 		(uuid "e3d556aa-15bc-44b1-ae7d-e0e1683fc0f0")
 	)
-	(label "CCLK"
+	(label "QSPI_SCK"
 		(at 128.27 53.34 0)
 		(effects
 			(font
@@ -8668,6 +9342,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 363.22 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d0ef991-19f9-4d59-946e-1bd9958f0e72")
+		(property "Reference" "C50"
+			(at 363.22 113.03 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 363.22 120.904 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+			(at 367.03 115.8748 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 363.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 363.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "16bcefd2-b673-4577-8ea6-6d12c34f01a0")
+		)
+		(pin "1"
+			(uuid "4df84ab4-0e46-42bd-840f-6cb365f74918")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "C50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 137.16 25.4 180)
 		(unit 1)
@@ -8840,7 +9593,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 144.78 106.68 90)
+		(at 137.16 106.68 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8850,7 +9603,7 @@
 		(dnp no)
 		(uuid "62bc34b1-dd9e-4a7d-b5e9-ae71da541a5f")
 		(property "Reference" "R16"
-			(at 139.7 105.41 90)
+			(at 132.08 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8860,7 +9613,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 149.606 105.41 90)
+			(at 141.986 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8870,7 +9623,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 108.458 90)
+			(at 137.16 108.458 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8881,7 +9634,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 106.68 0)
+			(at 137.16 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8892,7 +9645,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 144.78 106.68 0)
+			(at 137.16 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8918,8 +9671,139 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb:MX25L3233FM2I-08G")
+		(at 345.44 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "689e4427-892b-4209-9741-7168a51dbc82")
+		(property "Reference" "U3"
+			(at 345.44 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX25L3233FM2I-08G"
+			(at 345.44 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+			(at 345.44 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/_Macronix-MX25L3233FM2I-08G_C190802.html"
+			(at 345.44 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 345.44 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MXIC(旺宏电子)"
+			(at 345.44 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "MX25L3233FM2I-08G"
+			(at 345.44 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C190802"
+			(at 345.44 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "6"
+			(uuid "3a07c09a-c962-40ca-a455-6a62ed6e5e0d")
+		)
+		(pin "1"
+			(uuid "adb9e646-f4d9-4328-af5b-f6636570cfae")
+		)
+		(pin "4"
+			(uuid "e8ab96db-3446-49ab-af48-a774b83e589e")
+		)
+		(pin "2"
+			(uuid "a905a9bc-18b3-424d-98c7-f3c84a000954")
+		)
+		(pin "5"
+			(uuid "a4bbf920-aa93-427c-b8ca-54b4f21c221a")
+		)
+		(pin "8"
+			(uuid "adb24c90-10cb-43f4-bc88-91e7d99fd658")
+		)
+		(pin "7"
+			(uuid "424b7543-b464-404c-a57d-e4e712650a99")
+		)
+		(pin "3"
+			(uuid "4771a859-a1c0-4bcf-a854-5a6e7e72f548")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 144.78 88.9 90)
+		(at 135.89 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8929,7 +9813,7 @@
 		(dnp no)
 		(uuid "6a179227-19c6-46a0-bece-d6a24330895b")
 		(property "Reference" "R18"
-			(at 139.7 87.63 90)
+			(at 130.81 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8939,7 +9823,7 @@
 			)
 		)
 		(property "Value" "4k7"
-			(at 149.606 87.63 90)
+			(at 140.716 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8949,7 +9833,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 144.78 90.678 90)
+			(at 135.89 90.678 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8960,7 +9844,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 88.9 0)
+			(at 135.89 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8971,7 +9855,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 144.78 88.9 0)
+			(at 135.89 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8991,6 +9875,85 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
 					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 359.41 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e78fd98-200c-4ac9-99c3-197710b949bc")
+		(property "Reference" "#PWR063"
+			(at 359.41 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 359.41 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 359.41 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.41 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 359.41 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf2eb953-58e6-4853-b1f1-16edade81a71")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -9623,6 +10586,164 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 374.65 133.35 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c487f17a-1861-4262-b617-260e6695f90a")
+		(property "Reference" "R22"
+			(at 369.824 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 379.476 132.08 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+			(at 374.65 135.128 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 374.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 374.65 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9daeb67f-4f39-4cfa-a507-7f6d5bd48c45")
+		)
+		(pin "2"
+			(uuid "f9c0cb34-1072-4a2c-925c-a4c3081eb233")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 322.58 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c65ab5ec-a265-4f64-99f2-f5b7b72143b0")
+		(property "Reference" "#PWR064"
+			(at 322.58 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 322.58 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 322.58 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 322.58 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3f29d795-3e66-4cd2-a034-3d95af676519")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 62.23 229.87 0)
 		(unit 1)
 		(body_style 1)
@@ -9903,6 +11024,86 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 316.23 130.81 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d4204cce-805b-4bf3-a64f-45c1ec5132b1")
+		(property "Reference" "R21"
+			(at 311.658 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 321.056 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+			(at 316.23 132.588 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 316.23 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f802b82-94da-4336-a26b-f3dd7804d9d0")
+		)
+		(pin "2"
+			(uuid "a83265a0-d25c-4dba-b840-5072c8c322b5")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 62.23 176.53 90)
 		(unit 1)
 		(body_style 1)
@@ -9975,6 +11176,86 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
 					(reference "R13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 316.23 128.27 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc129530-6249-4714-8dbe-14388f69e816")
+		(property "Reference" "R20"
+			(at 311.658 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 321.056 127 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+			(at 316.23 130.048 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 316.23 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 316.23 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a43c826-4f03-41cd-b0cf-a694ae1772a8")
+		)
+		(pin "2"
+			(uuid "a661f59a-8595-40f4-a6ab-5d6099b4cde8")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -10138,7 +11419,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 144.78 86.36 90)
+		(at 374.65 128.27 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10146,9 +11427,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f060dee9-51e3-4e99-a831-992d8315cc28")
-		(property "Reference" "R17"
-			(at 139.7 85.09 90)
+		(uuid "e8f1a6dd-69f6-466c-a901-eb6f9165c199")
+		(property "Reference" "R19"
+			(at 369.824 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10157,8 +11438,8 @@
 				)
 			)
 		)
-		(property "Value" "4k7"
-			(at 149.606 85.09 90)
+		(property "Value" "100"
+			(at 379.476 127 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10167,8 +11448,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 144.78 88.138 90)
+		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+			(at 374.65 130.048 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10179,7 +11460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 144.78 86.36 0)
+			(at 374.65 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10190,7 +11471,86 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 144.78 86.36 0)
+			(at 374.65 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "13db6687-bc9e-4cf7-aa67-19364894008a")
+		)
+		(pin "2"
+			(uuid "2b653aff-c613-41e1-bd80-4b1c6b34992b")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 135.89 86.36 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f060dee9-51e3-4e99-a831-992d8315cc28")
+		(property "Reference" "R17"
+			(at 130.81 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4k7"
+			(at 140.716 85.09 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.89 88.138 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 135.89 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10210,6 +11570,84 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
 					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 368.3 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f6f1bdb7-9327-44bb-9400-0fdd86150371")
+		(property "Reference" "#PWR062"
+			(at 368.3 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 368.3 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 368.3 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "abc3eb9b-a148-44e8-8c64-4e3ecb70d234")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
