@@ -1171,7 +1171,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "jlcpcb:HSO321S12MHZ3.3V"
+		(symbol "jlcpcb:HSO321S12.288MHZ"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1187,7 +1187,7 @@
 					)
 				)
 			)
-			(property "Value" "HSO321S 12MHZ 3.3V"
+			(property "Value" "HSO321S 12.288MHZ"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1197,7 +1197,7 @@
 					)
 				)
 			)
-			(property "Footprint" "mic_array:OSC-SMD_4P-L3.2-W2.5-BL_TG-5006CE"
+			(property "Footprint" "mic_array:OSC-SMD_4P-L3.2-W2.5-BL"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1208,7 +1208,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/SMD-Oscillators-XO_Harmony-Elec-HSO321S-12MHZ-3-3V-40-85_C160457.html"
+			(property "Datasheet" "https://lcsc.com/product-detail/SMD-Oscillators-XO_Harmony-Elec-HSO321S-12-288MHZ-3-3V-40-85_C160458.html"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1241,7 +1241,7 @@
 					)
 				)
 			)
-			(property "MPN" "HSO321S 12MHZ 3.3V -40~+85℃"
+			(property "MPN" "HSO321S 12.288MHZ 3.3V -40~+85℃"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1252,7 +1252,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C160457"
+			(property "LCSC Part" "C160458"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1274,7 +1274,7 @@
 					)
 				)
 			)
-			(symbol "HSO321S12MHZ3.3V_0_1"
+			(symbol "HSO321S12.288MHZ_0_1"
 				(rectangle
 					(start -5.08 5.08)
 					(end 5.08 -5.08)
@@ -6367,8 +6367,8 @@
 		(uuid "48ce4867-380b-4d71-89f5-44bb406647c1")
 	)
 	(rectangle
-		(start 320.04 127)
-		(end 368.3 179.07)
+		(start 317.5 127)
+		(end 377.19 179.07)
 		(stroke
 			(width 1.016)
 			(type solid)
@@ -6433,7 +6433,7 @@
 	)
 	(text "Crystal Oscilator"
 		(exclude_from_sim no)
-		(at 345.186 132.842 0)
+		(at 347.726 134.112 0)
 		(effects
 			(font
 				(size 3.175 3.175)
@@ -6584,10 +6584,22 @@
 		(uuid "67979cd8-30de-469a-a284-4a6f4d7fa0dd")
 	)
 	(junction
+		(at 336.55 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9fd126e9-56ae-458d-b31e-cdcf985adcd6")
+	)
+	(junction
 		(at 110.49 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b4698de2-4f87-4d43-a6c4-aaf182f4f511")
+	)
+	(junction
+		(at 326.39 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b496d619-0ab5-4bc3-9310-4f85ee6432d3")
 	)
 	(junction
 		(at 146.05 36.83)
@@ -6643,6 +6655,16 @@
 	)
 	(wire
 		(pts
+			(xy 354.33 160.02) (xy 355.6 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05cf1d7e-ff38-47de-b4eb-08fc7c9befae")
+	)
+	(wire
+		(pts
 			(xy 152.4 29.21) (xy 162.56 29.21)
 		)
 		(stroke
@@ -6660,6 +6682,16 @@
 			(type default)
 		)
 		(uuid "099ac58c-925f-434e-b5d6-d96c63d8974f")
+	)
+	(wire
+		(pts
+			(xy 326.39 163.83) (xy 326.39 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c6cc5e0-5d3c-43e1-a5e0-d6169b24a46d")
 	)
 	(wire
 		(pts
@@ -6763,6 +6795,16 @@
 	)
 	(wire
 		(pts
+			(xy 354.33 154.94) (xy 356.87 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29dbf164-6273-474e-8204-1b621aef145a")
+	)
+	(wire
+		(pts
 			(xy 76.2 162.56) (xy 72.39 162.56)
 		)
 		(stroke
@@ -6780,6 +6822,16 @@
 			(type default)
 		)
 		(uuid "30b0cf9b-0cb0-4793-8060-68fd3d5ad1ce")
+	)
+	(wire
+		(pts
+			(xy 336.55 154.94) (xy 339.09 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3243e060-50c1-4de9-a56f-16e06b71d5c2")
 	)
 	(wire
 		(pts
@@ -6823,6 +6875,26 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 160.02) (xy 336.55 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bc364dc-1371-43e2-87e2-1c18d66781c5")
+	)
+	(wire
+		(pts
+			(xy 355.6 160.02) (xy 355.6 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fcd4c75-27d7-49e6-952d-df0045db268c")
+	)
+	(wire
+		(pts
 			(xy 158.75 64.77) (xy 162.56 64.77)
 		)
 		(stroke
@@ -6833,6 +6905,16 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 152.4) (xy 326.39 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4870f90e-8a2f-4851-8ad4-821888bf121e")
+	)
+	(wire
+		(pts
 			(xy 129.54 87.63) (xy 162.56 87.63)
 		)
 		(stroke
@@ -6840,6 +6922,16 @@
 			(type default)
 		)
 		(uuid "4b6d1530-57b8-4299-84aa-df0b4bf1621c")
+	)
+	(wire
+		(pts
+			(xy 364.49 154.94) (xy 372.11 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4bc969a6-970f-497b-bd23-7b0006e79685")
 	)
 	(polyline
 		(pts
@@ -7086,6 +7178,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 140.97) (xy 162.56 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cd1b686-3b75-4a03-af91-32e66907cc78")
+	)
+	(wire
+		(pts
 			(xy 59.69 165.1) (xy 59.69 167.64)
 		)
 		(stroke
@@ -7308,6 +7410,16 @@
 	)
 	(wire
 		(pts
+			(xy 326.39 154.94) (xy 336.55 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd9d35d7-cb57-4a22-9142-0336588e3c25")
+	)
+	(wire
+		(pts
 			(xy 129.54 67.31) (xy 162.56 67.31)
 		)
 		(stroke
@@ -7335,6 +7447,16 @@
 			(type default)
 		)
 		(uuid "d75aec72-d0dc-4461-9655-c1e4d6d65feb")
+	)
+	(wire
+		(pts
+			(xy 336.55 160.02) (xy 336.55 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d96dc369-95cd-4491-a2ea-afc2a0e6799a")
 	)
 	(wire
 		(pts
@@ -8292,6 +8414,16 @@
 		)
 		(uuid "00548548-e0c5-4f0c-95b6-4693444b5d8e")
 	)
+	(label "CLK"
+		(at 372.11 154.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0423df45-aaeb-419b-87b7-573af22c6a85")
+	)
 	(label "MODE1"
 		(at 63.5 224.79 0)
 		(effects
@@ -8311,6 +8443,16 @@
 			(justify right bottom)
 		)
 		(uuid "080c8e93-2328-432d-ad66-7fa374038291")
+	)
+	(label "CLK"
+		(at 129.54 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1c6e4374-7a04-4f22-97ce-b1b168e1b566")
 	)
 	(label "TDI"
 		(at 129.54 67.31 0)
@@ -9265,6 +9407,85 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
 					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 355.6 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e0d5379-fdc5-488d-a570-05ee609e9254")
+		(property "Reference" "#PWR0108"
+			(at 355.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 355.6 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 355.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7384bf73-d277-46b9-9de2-33f671f28bad")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "#PWR0108")
 					(unit 1)
 				)
 			)
@@ -10696,8 +10917,8 @@
 		)
 	)
 	(symbol
-		(lib_id "jlcpcb:HSO321S12MHZ3.3V")
-		(at 344.17 156.21 0)
+		(lib_id "Device:C")
+		(at 326.39 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10706,29 +10927,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "484cf89b-f121-4f6e-9758-1bf199800700")
-		(property "Reference" "X1"
-			(at 344.17 146.05 0)
+		(uuid "4ea4080a-9213-41d3-a286-5b2ea1c637c7")
+		(property "Reference" "C52"
+			(at 330.2 157.4799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "HSO321S 12MHZ 3.3V"
-			(at 344.17 148.59 0)
+		(property "Value" "100n"
+			(at 330.2 160.0199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "mic_array:OSC-SMD_4P-L3.2-W2.5-BL_TG-5006CE"
-			(at 344.17 166.37 0)
+		(property "Footprint" "mic_array:OSC-SMD_4P-L3.2-W2.5-BL"
+			(at 327.3552 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10738,8 +10961,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/SMD-Oscillators-XO_Harmony-Elec-HSO321S-12MHZ-3-3V-40-85_C160457.html"
-			(at 344.17 168.91 0)
+		(property "Datasheet" ""
+			(at 326.39 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10749,8 +10972,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 344.17 156.21 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 326.39 158.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10759,56 +10982,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(property "Manufacturer" "HELE(台湾加高)"
-			(at 344.17 171.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "HSO321S 12MHZ 3.3V -40~+85℃"
-			(at 344.17 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC Part" "C160457"
-			(at 344.17 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "19d83387-7828-4d66-9913-ac57ec522a70")
 		)
 		(pin "2"
-			(uuid "1a74514d-e88b-459b-9357-b104f7e092ff")
-		)
-		(pin "3"
-			(uuid "26a9763e-a3c7-4f7a-85bf-87f964b07c2e")
+			(uuid "dc628698-9a41-4f4b-a16a-39dbaf76fc1a")
 		)
 		(pin "1"
-			(uuid "7fd5f9a0-81b4-4a16-aae7-ed77f727bc56")
+			(uuid "dd1cb75e-47d8-4323-990a-414e5d26dda0")
 		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
-					(reference "X1")
+					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -11333,6 +11517,165 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
 					(reference "#PWR056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 326.39 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "72d0b27b-057b-46f2-9cb3-6f89e1cc13e7")
+		(property "Reference" "#PWR0107"
+			(at 326.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 326.39 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 326.39 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 326.39 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6eb764d-0246-49b4-99fb-1f3f5e3c08d8")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 360.68 154.94 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78000554-d7f1-4687-b5f6-30f59361a993")
+		(property "Reference" "R35"
+			(at 360.68 148.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 360.68 151.13 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+			(at 360.68 156.718 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 360.68 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1e0e298-66c7-4331-a510-5d6b3f22d5a2")
+		)
+		(pin "2"
+			(uuid "3ec3f53e-95f8-4dcb-bcf8-dc4427ae046e")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -12284,6 +12627,125 @@
 		)
 	)
 	(symbol
+		(lib_id "jlcpcb:HSO321S12.288MHZ")
+		(at 346.71 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cf136886-e877-4e66-a119-18d7f756b035")
+		(property "Reference" "X1"
+			(at 346.71 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HSO321S 12.288MHZ"
+			(at 346.71 149.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mic_array:OSC-SMD_4P-L3.2-W2.5-BL"
+			(at 346.71 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/SMD-Oscillators-XO_Harmony-Elec-HSO321S-12-288MHZ-3-3V-40-85_C160458.html"
+			(at 346.71 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "HELE(台湾加高)"
+			(at 346.71 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "HSO321S 12.288MHZ 3.3V -40~+85℃"
+			(at 346.71 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C160458"
+			(at 346.71 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "ca97f953-975f-4042-b23b-b97cff92d947")
+		)
+		(pin "1"
+			(uuid "a7c52045-3e28-4510-ba43-21bdf27a4868")
+		)
+		(pin "4"
+			(uuid "079896f1-8b5d-4c73-88dd-eeacd86ca61d")
+		)
+		(pin "3"
+			(uuid "27f45e10-6c85-428d-8311-594f26a42d42")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "X1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 110.49 82.55 270)
 		(unit 1)
@@ -13105,6 +13567,84 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
 					(reference "#PWR054")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 326.39 152.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e34e7a09-0a38-4de4-bfd6-005f206f30e3")
+		(property "Reference" "#PWR0106"
+			(at 326.39 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 326.39 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 326.39 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 326.39 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a96a5e0-5ca3-4d67-b1b2-28030b2b2717")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/9ce6ed8a-a8d7-47dd-9a41-5ca48689669e"
+					(reference "#PWR0106")
 					(unit 1)
 				)
 			)
