@@ -9014,7 +9014,7 @@
 		)
 		(uuid "257a1606-d623-4b89-a74a-7df1fd875401")
 	)
-	(label "D01_DIN"
+	(label "QSPI_IO1"
 		(at 308.61 166.37 180)
 		(effects
 			(font
@@ -9044,7 +9044,7 @@
 		)
 		(uuid "44a17cac-3ab3-4156-8b68-e749796f1829")
 	)
-	(label "D03"
+	(label "QSPI_IO3"
 		(at 387.35 166.37 0)
 		(effects
 			(font
@@ -9194,7 +9194,7 @@
 		)
 		(uuid "cbd1154e-01ec-4298-a229-feb1a7208450")
 	)
-	(label "D02"
+	(label "QSPI_IO2"
 		(at 308.61 168.91 180)
 		(effects
 			(font
@@ -9244,7 +9244,7 @@
 		)
 		(uuid "dd678cc0-8ddc-426c-995d-b22b706efca6")
 	)
-	(label "D00_MOSI"
+	(label "QSPI_IO0"
 		(at 387.35 171.45 0)
 		(effects
 			(font
