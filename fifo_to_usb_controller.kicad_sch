@@ -3886,6 +3886,19 @@
 		)
 		(uuid "e8617733-6bd7-41cb-839a-3eb99c27858a")
 	)
+	(text "FIFO to USB Controller"
+		(exclude_from_sim no)
+		(at 212.852 24.638 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.524)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "00fb42d9-bca7-450b-889a-35036e34bcf9")
+	)
 	(text "DESIGN NOTE:\nEnables the current FIFO data byte to be driven onto D0...D7 when RD# goes low. \nThe next FIFO data byte (if available) is fetched from the receive FIFO buffer each \nCLKOUT cycle until RD# goes high\np.15 Table 3.7"
 		(exclude_from_sim no)
 		(at 283.21 218.44 0)
