@@ -1032,6 +1032,243 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "jlcpcb:93LC56BT-I_OT"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "93LC56BT-I/OT"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "mic_array:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Others_MICROCHIP_93LC56BT-I-OT_93LC56BT-I-OT_C190271.html"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "MICROCHIP(美国微芯)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "93LC56BT-I/OT"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C190271"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "EEPROM"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "93LC56BT-I_OT_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -6.98 4.44)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "DO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "DI"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "CS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "jlcpcb:FT232HL"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2485,8 +2722,8 @@
 		(uuid "7ae21eb8-3368-4763-b891-685723a0c673")
 	)
 	(rectangle
-		(start 58.166 148.082)
-		(end 134.366 178.562)
+		(start 74.676 146.812)
+		(end 150.876 177.292)
 		(stroke
 			(width 1.27)
 			(type solid)
@@ -2563,8 +2800,8 @@
 		(uuid "be8fae78-b0f0-4f1f-ae27-c1f6975d85aa")
 	)
 	(rectangle
-		(start 61.976 59.182)
-		(end 146.05 77.47)
+		(start 84.836 60.452)
+		(end 168.91 78.74)
 		(stroke
 			(width 1.27)
 			(type solid)
@@ -2576,8 +2813,8 @@
 		(uuid "d3ed56f5-0ffa-407e-b9ec-c44ab20c7498")
 	)
 	(rectangle
-		(start 97.79 96.774)
-		(end 135.89 108.204)
+		(start 113.03 98.044)
+		(end 151.13 109.474)
 		(stroke
 			(width 1.27)
 			(type solid)
@@ -2687,7 +2924,7 @@
 	)
 	(text "LAYOUT NOTE:\nKeep trace short and \naway from noisy signals"
 		(exclude_from_sim no)
-		(at 99.06 102.87 0)
+		(at 114.3 104.14 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -2711,7 +2948,7 @@
 	)
 	(text "DESIGN NOTE:\nsingle  channel USB  2.0  Hi-Speed (480Mb/s) \nto UART/FIFO IC.\nThe FT232H requires USB device drivers, \navailable free from http://www.ftdichip.com,to operate."
 		(exclude_from_sim no)
-		(at 63.5 68.58 0)
+		(at 86.36 69.85 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -2759,7 +2996,7 @@
 	)
 	(text "DESIGN NOTE:\nWhen high, do not read data from the FIFO. \nWhen low, there is data available in the \nFIFO whichcan be read by driving RD# low. \nWhen in synchronous mode, data is transferred\n on every clock that RXF# and RD# are both \nlow. Note that the OE# pin must be driven low \nat least 1 clock period before asserting RD# low.\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 59.69 163.83 0)
+		(at 76.2 162.56 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -3072,7 +3309,7 @@
 	)
 	(polyline
 		(pts
-			(xy 134.62 148.59) (xy 157.48 143.51)
+			(xy 151.13 146.05) (xy 157.48 143.51)
 		)
 		(stroke
 			(width 0.254)
@@ -3194,7 +3431,7 @@
 	)
 	(polyline
 		(pts
-			(xy 137.16 101.6) (xy 163.83 102.87)
+			(xy 151.13 102.87) (xy 163.83 102.87)
 		)
 		(stroke
 			(width 0.254)
@@ -7287,6 +7524,131 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/d9a8b9b0-d6df-4385-b36e-b5211925a64f"
 					(reference "C64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "jlcpcb:93LC56BT-I_OT")
+		(at 43.18 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4341f31-0ac6-45a0-b17d-16cb096a441b")
+		(property "Reference" "U4"
+			(at 43.18 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "93LC56BT-I/OT"
+			(at 43.18 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "mic_array:SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BR"
+			(at 43.18 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Others_MICROCHIP_93LC56BT-I-OT_93LC56BT-I-OT_C190271.html"
+			(at 43.18 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "MICROCHIP(美国微芯)"
+			(at 43.18 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "93LC56BT-I/OT"
+			(at 43.18 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C190271"
+			(at 43.18 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "3c8217e4-32d5-4950-8f6c-e26f9f0dfbc9")
+		)
+		(pin "3"
+			(uuid "1d4b2808-4052-4ccc-99dc-e0d8e50eeb3c")
+		)
+		(pin "6"
+			(uuid "0601d525-5c56-4dbb-a3c0-026dca2e32ec")
+		)
+		(pin "5"
+			(uuid "746e134d-b061-4d99-9f90-7f0cd86731e6")
+		)
+		(pin "1"
+			(uuid "51152baa-67c8-4f0c-94cf-b3f591dbe03c")
+		)
+		(pin "2"
+			(uuid "ae899ca3-f29b-4e71-9759-2379ed61c382")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/d9a8b9b0-d6df-4385-b36e-b5211925a64f"
+					(reference "U4")
 					(unit 1)
 				)
 			)
