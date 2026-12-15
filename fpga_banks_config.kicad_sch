@@ -6341,6 +6341,19 @@
 		(uuid "01d0779d-985a-4e54-baa6-4dd616e1964c")
 	)
 	(rectangle
+		(start 320.04 174.498)
+		(end 375.92 183.261)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 0 0 255 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "04a3e99e-ea24-45a2-8da7-05917f268c6a")
+	)
+	(rectangle
 		(start 57.658 44.704)
 		(end 96.52 57.15)
 		(stroke
@@ -6368,7 +6381,7 @@
 	)
 	(rectangle
 		(start 317.5 127)
-		(end 377.19 179.07)
+		(end 378.46 185.42)
 		(stroke
 			(width 1.016)
 			(type solid)
@@ -6489,6 +6502,18 @@
 			(justify left)
 		)
 		(uuid "99ded9c6-072e-4e89-afe3-2bd00005aa9a")
+	)
+	(text "LAYOUT NOTE:\nPlace resistor close to the oscillator's output pin\nto slow edge and slightly damp ringing and overshoot"
+		(exclude_from_sim no)
+		(at 321.31 179.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 255 1)
+			)
+			(justify left)
+		)
+		(uuid "b6a8f62c-560f-4c03-8d0a-1c1ce1126814")
 	)
 	(text "DESIGN NOTE:\nIf the VCCO_0 supply for bank 0 is \nsupplied with 2.5V or 3.3V, then the\nCFGBVS pin must be tied High\nUG470 Table 2-4"
 		(exclude_from_sim no)
@@ -6925,7 +6950,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 154.94) (xy 372.11 154.94)
+			(xy 364.49 154.94) (xy 375.92 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8414,8 +8439,8 @@
 		)
 		(uuid "00548548-e0c5-4f0c-95b6-4693444b5d8e")
 	)
-	(label "CLK"
-		(at 372.11 154.94 180)
+	(label "FPGA_CLK"
+		(at 375.92 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8444,7 +8469,7 @@
 		)
 		(uuid "080c8e93-2328-432d-ad66-7fa374038291")
 	)
-	(label "CLK"
+	(label "FPGA_CLK"
 		(at 129.54 140.97 0)
 		(effects
 			(font
