@@ -773,8 +773,8 @@
 		)
 	)
 	(rectangle
-		(start 67.945 63.5)
-		(end 101.981 71.882)
+		(start 86.36 55.499)
+		(end 120.396 63.881)
 		(stroke
 			(width 0.762)
 			(type solid)
@@ -878,7 +878,7 @@
 	)
 	(text "DESIGN NOTE:\nAll tests by manufacterer have\nbeen done on 1.8V supply"
 		(exclude_from_sim no)
-		(at 69.215 67.691 0)
+		(at 87.63 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2137,7 +2137,7 @@
 		)
 		(uuid "fdfcab42-e80e-429f-b897-78ddec75f13f")
 	)
-	(hierarchical_label "MIC_PB_CLK"
+	(hierarchical_label "MIC_34_CLK"
 		(shape input)
 		(at 168.91 204.47 0)
 		(effects
@@ -2148,7 +2148,7 @@
 		)
 		(uuid "0e903575-4d7f-40a0-9865-158a9793dc9f")
 	)
-	(hierarchical_label "MIC_PC_CLK"
+	(hierarchical_label "MIC_56_CLK"
 		(shape input)
 		(at 318.77 120.65 0)
 		(effects
@@ -2159,7 +2159,7 @@
 		)
 		(uuid "197de980-f59d-4f83-b186-d06739c05c99")
 	)
-	(hierarchical_label "MIC_PD_DATA"
+	(hierarchical_label "MIC_78_DATA"
 		(shape output)
 		(at 318.77 200.66 0)
 		(effects
@@ -2170,7 +2170,7 @@
 		)
 		(uuid "26a2e884-c9b6-4363-86ba-68100e19adfa")
 	)
-	(hierarchical_label "MIC_PC_DATA"
+	(hierarchical_label "MIC_56_DATA"
 		(shape output)
 		(at 318.77 116.84 0)
 		(effects
@@ -2181,7 +2181,7 @@
 		)
 		(uuid "5e5fcaae-a6e7-4110-a1d8-4afcc9f2b943")
 	)
-	(hierarchical_label "MIC_PA_DATA"
+	(hierarchical_label "MIC_12_DATA"
 		(shape output)
 		(at 168.91 111.76 0)
 		(effects
@@ -2192,7 +2192,7 @@
 		)
 		(uuid "61116c2a-2759-492c-a9a9-f31602787125")
 	)
-	(hierarchical_label "MIC_PA_CLK"
+	(hierarchical_label "MIC_12_CLK"
 		(shape input)
 		(at 168.91 115.57 0)
 		(effects
@@ -2203,7 +2203,7 @@
 		)
 		(uuid "65c410fc-1bcd-4f50-9989-731cfcee1fc2")
 	)
-	(hierarchical_label "MIC_PD_CLK"
+	(hierarchical_label "MIC_78_CLK"
 		(shape input)
 		(at 318.77 204.47 0)
 		(effects
@@ -2214,7 +2214,7 @@
 		)
 		(uuid "8f319903-132f-4371-b310-469a193c0034")
 	)
-	(hierarchical_label "MIC_PB_DATA"
+	(hierarchical_label "MIC_34_DATA"
 		(shape output)
 		(at 168.91 200.66 0)
 		(effects

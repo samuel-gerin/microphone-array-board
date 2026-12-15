@@ -63,6 +63,19 @@
 		(uuid "7c8c0719-f31d-4383-b495-df19449fb8e2")
 	)
 	(rectangle
+		(start 124.46 57.15)
+		(end 165.1 129.54)
+		(stroke
+			(width 0.762)
+			(type dot)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "87517169-3b17-44b9-9ff2-d9e7e0d46962")
+	)
+	(rectangle
 		(start 46.736 176.276)
 		(end 74.93 194.31)
 		(stroke
@@ -98,6 +111,17 @@
 			(justify left)
 		)
 		(uuid "227fc68e-502c-4689-88d2-d6a0c78c4c4b")
+	)
+	(text "FPGA"
+		(exclude_from_sim no)
+		(at 126.492 55.626 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 72 72 1)
+			)
+		)
+		(uuid "338f6d2f-fff3-4f15-a0c2-9f3fda86e370")
 	)
 	(text "DESIGN NOTE:\nExample text for\ninformational \ndesign notes."
 		(exclude_from_sim no)
@@ -237,7 +261,7 @@
 	)
 	(sheet
 		(at 83.82 95.25)
-		(size 33.02 21.59)
+		(size 33.02 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -263,7 +287,7 @@
 			)
 		)
 		(property "Sheetfile" "microphone_array.kicad_sch"
-			(at 83.82 117.4246 0)
+			(at 83.82 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -271,6 +295,86 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "MIC_12_CLK" input
+			(at 116.84 101.6 0)
+			(uuid "edee81d1-ee9a-40a9-8438-0cddbc6a004c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_12_DATA" output
+			(at 116.84 99.06 0)
+			(uuid "1312e038-a4d5-4806-9086-d45459201c56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_34_CLK" input
+			(at 116.84 107.95 0)
+			(uuid "39a3d0db-c9fd-458a-9fe4-531d34c749e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_34_DATA" output
+			(at 116.84 105.41 0)
+			(uuid "818156fb-1ce7-460f-af8d-f0b3ccc51a3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_56_CLK" input
+			(at 116.84 114.3 0)
+			(uuid "8f87d429-dca0-4154-8cd8-d890f3efab75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_56_DATA" output
+			(at 116.84 111.76 0)
+			(uuid "57416117-8727-4d92-a614-1111de222e81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_78_CLK" input
+			(at 116.84 120.65 0)
+			(uuid "58a1e8d6-1fa9-4885-a9a1-a8a23bcd8add")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_78_DATA" output
+			(at 116.84 118.11 0)
+			(uuid "6ecc8b93-7b59-4251-b493-07a14ea7981f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
@@ -329,7 +433,7 @@
 	)
 	(sheet
 		(at 128.27 95.25)
-		(size 33.02 21.59)
+		(size 33.02 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -355,7 +459,7 @@
 			)
 		)
 		(property "Sheetfile" "fpga_banks_config.kicad_sch"
-			(at 128.27 117.4246 0)
+			(at 128.27 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -375,7 +479,7 @@
 	)
 	(sheet
 		(at 172.72 95.25)
-		(size 33.02 21.59)
+		(size 33.02 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -401,7 +505,7 @@
 			)
 		)
 		(property "Sheetfile" "fifo_to_usb_controller.kicad_sch"
-			(at 172.72 117.4246 0)
+			(at 172.72 125.0446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -409,6 +513,96 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "FT_CLK" output
+			(at 172.72 116.84 180)
+			(uuid "13b09b7c-ba5d-4873-a7f4-2aa1857ce63f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_OE" input
+			(at 172.72 119.38 180)
+			(uuid "eb7634ab-e325-4fd1-b574-2ec7b488e72f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_RD" input
+			(at 172.72 107.95 180)
+			(uuid "77077873-c81d-42f8-911d-8c0d730f0b80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_RESET" input
+			(at 172.72 121.92 180)
+			(uuid "d9b06a92-ecca-40d0-9a89-aea9d5545b2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_RXF" output
+			(at 172.72 101.6 180)
+			(uuid "ce885804-bd5f-4245-85d9-943adde521b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_SIWU" input
+			(at 172.72 114.3 180)
+			(uuid "0409aa3d-870a-4f40-9dda-de63f15ca753")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_TXE" output
+			(at 172.72 104.14 180)
+			(uuid "0b415f9c-894a-4af0-9af6-58d8e69e66d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_WR" input
+			(at 172.72 110.49 180)
+			(uuid "fbffb66a-d9f0-4c7b-8f76-4f5290c80922")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "{FT_D}" bidirectional
+			(at 172.72 97.79 180)
+			(uuid "0a859130-ec24-4663-b3d8-4c4acab1d592")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
