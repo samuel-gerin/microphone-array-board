@@ -2054,6 +2054,19 @@
 		)
 	)
 	(rectangle
+		(start 205.486 76.962)
+		(end 284.226 109.982)
+		(stroke
+			(width 1.27)
+			(type solid)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5c235cab-d58a-4153-8f80-111923a340d0")
+	)
+	(rectangle
 		(start 191.77 54.61)
 		(end 245.11 72.898)
 		(stroke
@@ -2102,6 +2115,18 @@
 			(justify left)
 		)
 		(uuid "adaf283c-a7a5-4268-9363-98a28d59a1f6")
+	)
+	(text "DESIGN NOTE:\nThis is an EEPROM configurable option which \nis set usinga 'Suspend on DBus7 Low'bit on \nFT_PROG.This option is available when the \nFT232H is on a self powered mode and is used\nto prevent forcing current down the USB lines \nwhen the host or hub is powered off. \nPWRSAV# = 1 : Normal Operation \nPWRSAV# = 0 : FT232H forced into SUSPEND mode. \np.10 Table 3.2"
+		(exclude_from_sim no)
+		(at 207.01 93.98 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "bf5a58d9-a290-40ce-aeab-2ac4c98ec5a5")
 	)
 	(junction
 		(at 163.83 78.74)
@@ -2338,6 +2363,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 71.12) (xy 176.53 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fbe6aa4-14e5-489b-bd27-baffe7380573")
+	)
+	(wire
+		(pts
 			(xy 161.29 60.96) (xy 163.83 60.96)
 		)
 		(stroke
@@ -2355,6 +2390,17 @@
 			(type default)
 		)
 		(uuid "770ef2a9-1b61-42f2-a954-7a474f4a105f")
+	)
+	(polyline
+		(pts
+			(xy 191.77 100.33) (xy 205.74 93.98)
+		)
+		(stroke
+			(width 0.254)
+			(type dot)
+			(color 72 72 72 1)
+		)
+		(uuid "81a5e136-6faf-459e-992a-5e9877efdd70")
 	)
 	(wire
 		(pts
@@ -2488,6 +2534,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 68.58) (xy 176.53 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5492ee0-1b2d-4380-839f-8f210ed74243")
+	)
+	(wire
+		(pts
 			(xy 161.29 58.42) (xy 163.83 58.42)
 		)
 		(stroke
@@ -2508,6 +2564,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 66.04) (xy 176.53 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f97570c1-87b5-46c6-b43c-1733c35c989b")
+	)
+	(wire
+		(pts
 			(xy 163.83 78.74) (xy 170.18 78.74)
 		)
 		(stroke
@@ -2515,6 +2581,36 @@
 			(type default)
 		)
 		(uuid "feac712a-b66b-4643-ae4e-1bcb9e6bb439")
+	)
+	(label "EECS"
+		(at 176.53 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "29bd38b1-35b6-4453-bfb2-e1df62ef2954")
+	)
+	(label "EECLK"
+		(at 176.53 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "85ba9e47-ecca-4b25-93f9-0d908c542520")
+	)
+	(label "EEDATA"
+		(at 176.53 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bc8a9f6a-be7b-424b-a35d-6f30f0fa6fcd")
 	)
 	(symbol
 		(lib_id "Device:LED")
