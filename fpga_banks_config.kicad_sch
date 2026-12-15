@@ -7095,6 +7095,16 @@
 	)
 	(wire
 		(pts
+			(xy 144.78 246.38) (xy 132.08 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39c16346-34dc-4622-b0b5-8dd25fbbe0a1")
+	)
+	(wire
+		(pts
 			(xy 375.92 213.36) (xy 375.92 215.9)
 		)
 		(stroke
@@ -7665,16 +7675,6 @@
 			(type default)
 		)
 		(uuid "a3049c70-f7a6-4b87-bc3c-f8fd1c68293b")
-	)
-	(wire
-		(pts
-			(xy 144.78 243.84) (xy 132.08 243.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3ea52d5-b41d-4e61-b7d6-ffa52231a576")
 	)
 	(wire
 		(pts
@@ -9367,7 +9367,7 @@
 		)
 		(uuid "21760742-3f7a-4d3b-9bf5-9c5735f4e124")
 	)
-	(hierarchical_label "{FT_D}"
+	(hierarchical_label "FT_D[0..7]"
 		(shape bidirectional)
 		(at 111.76 246.38 180)
 		(effects
@@ -9501,14 +9501,14 @@
 	)
 	(hierarchical_label "FT_RESET"
 		(shape output)
-		(at 132.08 243.84 180)
+		(at 132.08 246.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "f9c3d330-8126-4396-b5d7-0717cb31701c")
+		(uuid "e66c07d9-93ea-42d5-8971-611209028e3e")
 	)
 	(hierarchical_label "FT_CLK_60M"
 		(shape input)

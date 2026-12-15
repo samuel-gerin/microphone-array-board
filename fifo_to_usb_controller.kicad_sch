@@ -6414,7 +6414,7 @@
 		)
 		(uuid "dbf1a5eb-a740-4ae4-97fe-d77bf277fd26")
 	)
-	(hierarchical_label "{FT_D}"
+	(hierarchical_label "FT_D[0..7]"
 		(shape bidirectional)
 		(at 163.83 132.08 180)
 		(effects

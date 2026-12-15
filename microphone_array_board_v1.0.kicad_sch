@@ -259,6 +259,176 @@
 		)
 		(uuid "f1ce7b2a-46c9-40a5-8425-426a75ab45da")
 	)
+	(wire
+		(pts
+			(xy 116.84 101.6) (xy 128.27 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0036ae96-5d5c-4d24-8b04-50365346c382")
+	)
+	(wire
+		(pts
+			(xy 161.29 101.6) (xy 172.72 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1131c99e-e849-49fe-86ee-618a6ae41026")
+	)
+	(wire
+		(pts
+			(xy 116.84 116.84) (xy 128.27 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1bfd7a09-b7c6-4130-bceb-26001e3687c4")
+	)
+	(wire
+		(pts
+			(xy 161.29 110.49) (xy 172.72 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27fe5cb0-d81b-4e1e-81dd-c115e2fd24d0")
+	)
+	(bus
+		(pts
+			(xy 161.29 97.79) (xy 172.72 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3908207b-4884-4266-bdc7-688fac0460b4")
+	)
+	(wire
+		(pts
+			(xy 161.29 116.84) (xy 172.72 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b162ff6-baca-4231-a21f-8106fbdbf132")
+	)
+	(wire
+		(pts
+			(xy 161.29 107.95) (xy 172.72 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ffb25ea-75c4-4f0d-9838-74339478b898")
+	)
+	(wire
+		(pts
+			(xy 161.29 123.19) (xy 172.72 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55dc634f-9e41-4a24-97a7-72c911075790")
+	)
+	(wire
+		(pts
+			(xy 116.84 107.95) (xy 128.27 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63d8f06b-cddd-415e-999d-7627b7c10555")
+	)
+	(wire
+		(pts
+			(xy 116.84 120.65) (xy 128.27 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73d00978-d8c8-41e5-82b1-e50d94eccf9d")
+	)
+	(wire
+		(pts
+			(xy 161.29 120.65) (xy 172.72 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75e3cc41-0a3d-485e-9267-7eb6d33d102f")
+	)
+	(wire
+		(pts
+			(xy 116.84 104.14) (xy 128.27 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ebb643e-09af-43d4-a958-1d09a2236bc9")
+	)
+	(wire
+		(pts
+			(xy 116.84 114.3) (xy 128.27 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0513120-87ca-4d0a-af5b-e9b675d49e15")
+	)
+	(wire
+		(pts
+			(xy 116.84 110.49) (xy 128.27 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b74a8363-d958-45b6-9985-6b48c6c9e15b")
+	)
+	(wire
+		(pts
+			(xy 161.29 104.14) (xy 172.72 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c6b109ca-03a4-4aba-a0c9-b082990f358e")
+	)
+	(wire
+		(pts
+			(xy 116.84 123.19) (xy 128.27 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec24d0e5-3905-4eab-b6e9-ccf1a561e10c")
+	)
+	(wire
+		(pts
+			(xy 161.29 114.3) (xy 172.72 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdfcd0d6-8885-4153-98d7-81b125f456ec")
+	)
 	(sheet
 		(at 83.82 95.25)
 		(size 33.02 30.48)
@@ -469,6 +639,176 @@
 				(justify left top)
 			)
 		)
+		(pin "FT_CLK_60M" input
+			(at 161.29 116.84 0)
+			(uuid "32688e0e-20c8-4b8a-8ac3-506f8d479981")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_OE" output
+			(at 161.29 120.65 0)
+			(uuid "55bf89fb-8fdd-4056-8bfa-ba650a7b104d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_RD" output
+			(at 161.29 107.95 0)
+			(uuid "1cafff1b-6c88-4340-bc20-b2932b7e94a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_RESET" output
+			(at 161.29 123.19 0)
+			(uuid "319cc875-f599-4981-b097-161b23d6e1cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_RXF" input
+			(at 161.29 101.6 0)
+			(uuid "37df850a-81cf-4b52-a462-f2838370629e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_SIWU" output
+			(at 161.29 114.3 0)
+			(uuid "42417375-f18f-4e1d-95aa-472113025111")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_TXE" input
+			(at 161.29 104.14 0)
+			(uuid "c884ef84-1b32-4bc3-a5c9-769c72932321")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FT_WR" output
+			(at 161.29 110.49 0)
+			(uuid "a0136e65-833d-46e9-999c-59796e2d4003")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIC_12_CLK" output
+			(at 128.27 104.14 180)
+			(uuid "1b355a71-437e-45a2-8aff-6316ca626483")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_12_DATA" input
+			(at 128.27 101.6 180)
+			(uuid "313733fb-1d9d-41ce-be5d-69e6f07e2eb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_34_CLK" output
+			(at 128.27 110.49 180)
+			(uuid "e30d5d6d-48bf-4177-86a9-d68110748988")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_34_DATA" input
+			(at 128.27 107.95 180)
+			(uuid "80cd7d0a-9c27-4f05-b4f9-b4ed440460ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_56_CLK" output
+			(at 128.27 116.84 180)
+			(uuid "072eb5e1-d04c-4ddb-b509-74139ee1b3ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_56_DATA" input
+			(at 128.27 114.3 180)
+			(uuid "9bca5c07-f2d5-4265-a1fe-be299bde9701")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_78_CLK" output
+			(at 128.27 123.19 180)
+			(uuid "2c0371dc-cc3f-44b6-a401-25efd376379a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIC_78_DATA" input
+			(at 128.27 120.65 180)
+			(uuid "6be863fa-3383-43b9-9178-03714cb85442")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FT_D[0..7]" bidirectional
+			(at 161.29 97.79 0)
+			(uuid "16358cdb-7994-4aff-98db-12c25f37ad42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0"
@@ -585,7 +925,7 @@
 				(justify left)
 			)
 		)
-		(pin "{FT_D}" bidirectional
+		(pin "FT_D[0..7]" bidirectional
 			(at 172.72 97.79 180)
 			(uuid "0a859130-ec24-4663-b3d8-4c4acab1d592")
 			(effects
