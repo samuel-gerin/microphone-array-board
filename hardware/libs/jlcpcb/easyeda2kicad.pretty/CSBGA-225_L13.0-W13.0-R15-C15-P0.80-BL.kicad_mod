@@ -473,7 +473,7 @@
 	(fp_line (start 6.50 6.50) (end 6.50 -6.50) (layer F.CrtYd) (width 0.05))
 	(fp_line (start 6.50 -6.50) (end -6.50 6.50) (layer F.CrtYd) (width 0.05))
 	(fp_poly (pts (xy -6.576187 6.576187) (xy -5.856188 6.576187) (xy -6.576187 5.856188) (xy -6.576187 6.576187)) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS"))
-	(model "${KIPRJMOD}/libs/mic_array.3dshapes/CSBGA-225_L13.0-W13.0-R15-C15-P0.80-BL.wrl"
+	(model "${KIPRJMOD}/libs/jlcpcb/easyeda2kicad.3dshapes/CSBGA-225_L13.0-W13.0-R15-C15-P0.80-BL.wrl"
 		(offset (xyz 0.000 0.000 0.000))
 		(scale (xyz 1 1 1))
 		(rotate (xyz 0 0 270))

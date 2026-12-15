@@ -1,17 +1,24 @@
-# KiCad local state and lock files
+# KiCad lock, backup and autosave files
 *.lck
-*.kicad_prl
-fp-info-cache
-.history/
-
-# KiCad backups and autosaves
+*.bak
+*-bak
 *-backups/
 _autosave-*
 \#auto_saved_files#
-*.bak
-*.kicad_pcb-bak
-*.kicad_sch-bak
+_restore_backup_*/
+*_old
 *.tmp
+fp-info-cache
+
+# KiCad per-user window and view settings
+*.kicad_prl
+
+# KiCad local history (its own internal git repository)
+.history/
+
+# Generated reports
+*.rpt
+*.drc
 
 # OS and editor files
 .DS_Store

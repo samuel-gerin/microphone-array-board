@@ -1,0 +1,4 @@
+*.kicad_sch linguist-detectable
+*.kicad_pcb linguist-detectable
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
