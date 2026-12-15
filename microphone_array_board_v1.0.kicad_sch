@@ -174,6 +174,17 @@
 		)
 		(uuid "9217fdf5-e254-4e3b-9e01-0ce7322da7da")
 	)
+	(text "TO DO\n\nUSB BRIDGE (FT232H, sheet \"IO\")\n[ ] Decide: powered from USB cable or separate supply\n[ ] Power pins: VREGIN, VCCD, VCCIO, VPHY, VPLL, VCCA, VCORE\n[ ] Ferrite beads and decoupling on VPHY and VPLL\n[ ] 12 MHz crystal with load capacitors\n[ ] REF resistor 12k 1%, RESET# pull-up, TEST to GND\n[ ] EEPROM 93LC56B\n[ ] USB connector, D+/D- pair, protection diodes\n[ ] FIFO bus labels: D0-D7, RXF#, TXE#, RD#, WR#, SIWU#, OE#, CLKOUT\n\nFPGA USER PINS\n[ ] Oscillator to M9\n[ ] FT232H CLKOUT to A13 or B13, with 33R series\n[ ] FT232H bus on bank 15 (3V3)\n[ ] Mic data and clocks on bank 34 (1V8), 33R series on clocks\n[ ] Status LEDs, user button, spare header\n[ ] No-connect flags on unused pins\n[ ] Hierarchical pins between all sheets\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n[ ] 5V input and protection\n[ ] Regulators: 1V0, 1V8, 3V3\n[ ] Power-up order: 1V0 > 1V8 > 3V3 (DS189)\n[ ] Clean 1V8 branch for the mics\n\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
+		(exclude_from_sim no)
+		(at 208.788 100.076 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c627e34a-da83-4c37-8974-71be079a467d")
+	)
 	(text "ELECTRICAL\nCHARACTERISTICS:\nVoltage supplied,\nCurrent drawn, ..."
 		(exclude_from_sim no)
 		(at 81.28 184.15 0)
