@@ -2658,9 +2658,9 @@
 	)
 	(rectangle
 		(start 27.686 258.572)
-		(end 75.946 271.272)
+		(end 60.706 266.954)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2670,10 +2670,10 @@
 		(uuid "4068735a-d68e-40e9-8658-b202c065c8c6")
 	)
 	(rectangle
-		(start 261.62 98.044)
-		(end 391.414 112.014)
+		(start 261.62 101.6)
+		(end 350.012 112.014)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2683,10 +2683,10 @@
 		(uuid "4daa863b-d3aa-4b68-b001-d0c63ba264c9")
 	)
 	(rectangle
-		(start 252.476 61.722)
-		(end 331.216 94.742)
+		(start 252.476 72.136)
+		(end 308.102 94.742)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2696,10 +2696,10 @@
 		(uuid "5c235cab-d58a-4153-8f80-111923a340d0")
 	)
 	(rectangle
-		(start 261.366 115.062)
-		(end 391.16 127.762)
+		(start 261.366 119.38)
+		(end 349.504 127.762)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2709,10 +2709,10 @@
 		(uuid "6e479ee0-8b71-419b-a08d-1f5d66a6f94c")
 	)
 	(rectangle
-		(start 242.316 41.402)
-		(end 295.656 59.69)
+		(start 242.316 49.276)
+		(end 278.638 59.69)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2722,10 +2722,10 @@
 		(uuid "7ae21eb8-3368-4763-b891-685723a0c673")
 	)
 	(rectangle
-		(start 74.676 146.812)
-		(end 150.876 177.292)
+		(start 98.552 146.812)
+		(end 150.876 167.386)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2736,9 +2736,9 @@
 	)
 	(rectangle
 		(start 261.366 189.992)
-		(end 386.08 208.28)
+		(end 349.758 202.438)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2749,9 +2749,9 @@
 	)
 	(rectangle
 		(start 261.366 168.402)
-		(end 391.16 186.69)
+		(end 352.806 180.848)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2761,10 +2761,10 @@
 		(uuid "939b7013-8aff-428a-a5ea-2c7b11e55cc7")
 	)
 	(rectangle
-		(start 261.366 130.302)
-		(end 383.286 165.862)
+		(start 261.366 131.191)
+		(end 344.17 155.829)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2775,9 +2775,9 @@
 	)
 	(rectangle
 		(start 184.15 257.81)
-		(end 278.13 281.94)
+		(end 248.412 274.32)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2788,9 +2788,9 @@
 	)
 	(rectangle
 		(start 261.366 211.582)
-		(end 400.05 229.87)
+		(end 359.156 224.028)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2801,9 +2801,9 @@
 	)
 	(rectangle
 		(start 84.836 60.452)
-		(end 168.91 78.74)
+		(end 143.002 72.898)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -2813,10 +2813,10 @@
 		(uuid "d3ed56f5-0ffa-407e-b9ec-c44ab20c7498")
 	)
 	(rectangle
-		(start 113.03 98.044)
-		(end 151.13 109.474)
+		(start 123.952 98.679)
+		(end 151.13 107.061)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 0 0 255 1)
 		)
@@ -2827,9 +2827,9 @@
 	)
 	(rectangle
 		(start 79.756 261.112)
-		(end 133.35 271.272)
+		(end 117.094 267.462)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 0 0 255 1)
 		)
@@ -2840,10 +2840,10 @@
 	)
 	(text "DESIGN NOTE:\nEnables the current FIFO data byte to be driven onto D0...D7 when RD# goes low. \nThe next FIFO data byte (if available) is fetched from the receive FIFO buffer each \nCLKOUT cycle until RD# goes high\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 262.89 199.39 0)
+		(at 262.636 196.215 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2852,10 +2852,10 @@
 	)
 	(text "DESIGN NOTE:\n12MHz ± 0.003% fundamental mode, parallel cut type crystal.\nA value of 27pF is shown as the capacitor in the example,\nthis will be good for many crystals but it is recommended \nto select the loading capacitor value based on the \nmanufacturer's recommendations\np.54 Fig 6.4"
 		(exclude_from_sim no)
-		(at 185.42 270.256 0)
+		(at 185.42 266.065 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2864,10 +2864,10 @@
 	)
 	(text "DESIGN NOTE:\nThe Send Immediate / WakeUpsignal combines two functions on a single pin. \nIf USB is in suspend mode (PWREN# = 1) and remote wakeup is enabled in the \nEEPROM, strobing this pin low will cause the device to request a resume on \nthe USB Bus. Normally, this can be used to wake up the Host PC. During \nnormal operation (PWREN# = 0), if this pin is strobed low any data in the \ndevice RXbuffer will be sent out over USB on the next Bulk-IN request from \nthe drivers regardless of the pending packet size. This can be used to \noptimize USB transfer speed for some applications. Tie this pin to VCCIO \nif not used.\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 262.89 148.59 0)
+		(at 262.636 143.51 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2876,10 +2876,10 @@
 	)
 	(text "DESIGN NOTE:\nIC test pin -for normal operation \nmust be connected to GND.\np.10 Table 3.2"
 		(exclude_from_sim no)
-		(at 243.84 50.8 0)
+		(at 243.586 54.483 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2888,10 +2888,10 @@
 	)
 	(text "LAYOUT NOTE:\nPlace decoupling parts close to IC"
 		(exclude_from_sim no)
-		(at 81.28 266.7 0)
+		(at 81.026 264.287 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2900,10 +2900,10 @@
 	)
 	(text "DESIGN NOTE:\nWhen high, do not writedata into the FIFO. When low, data can be written into the FIFO \nby driving WR#low. When in synchronous mode, data is transferred on every clock that TXE# \nand WR#are both low\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 262.636 220.98 0)
+		(at 262.636 217.805 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2912,10 +2912,10 @@
 	)
 	(text "DESIGN NOTE:\nEnables the data byte on the D0...D7 pins to be written into the transmit FIFO buffer  \nwhen WR# is low. The next FIFO data byte is written to the transmit FIFO buffer each \nCLKOUT cycle until WR# goes high.\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 262.89 177.8 0)
+		(at 262.636 174.625 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2924,10 +2924,10 @@
 	)
 	(text "LAYOUT NOTE:\nKeep trace short and \naway from noisy signals"
 		(exclude_from_sim no)
-		(at 114.3 104.14 0)
+		(at 125.222 102.87 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2936,10 +2936,10 @@
 	)
 	(text "DESIGN NOTE:\nOutput enable when low to drive data onto D0-7. This should be driven low at least \n1 clock period before driving RD# low to allow for data buffer turn-around.\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 262.89 105.41 0)
+		(at 262.89 106.807 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2948,10 +2948,10 @@
 	)
 	(text "DESIGN NOTE:\nsingle  channel USB  2.0  Hi-Speed (480Mb/s) \nto UART/FIFO IC.\nThe FT232H requires USB device drivers, \navailable free from http://www.ftdichip.com,to operate."
 		(exclude_from_sim no)
-		(at 86.36 69.85 0)
+		(at 86.106 66.675 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2960,10 +2960,10 @@
 	)
 	(text "DESIGN NOTE:\nThis is an EEPROM configurable option which \nis set usinga 'Suspend on DBus7 Low'bit on \nFT_PROG.This option is available when the \nFT232H is on a self powered mode and is used\nto prevent forcing current down the USB lines \nwhen the host or hub is powered off. \nPWRSAV# = 1 : Normal Operation \nPWRSAV# = 0 : FT232H forced into SUSPEND mode. \np.10 Table 3.2"
 		(exclude_from_sim no)
-		(at 254 78.74 0)
+		(at 253.746 83.439 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2972,10 +2972,10 @@
 	)
 	(text "DESIGN NOTE:\n60 MHz Clock driven from the chip. All signals should be synchronized to this clock.\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 262.89 121.92 0)
+		(at 262.636 123.571 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2984,10 +2984,10 @@
 	)
 	(text "DESIGN NOTE:\nVRegin comes out of 3V3 LDO\np.53 Fig 6.3"
 		(exclude_from_sim no)
-		(at 29.21 265.43 0)
+		(at 28.956 262.763 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -2996,10 +2996,10 @@
 	)
 	(text "DESIGN NOTE:\nWhen high, do not read data from the FIFO. \nWhen low, there is data available in the \nFIFO whichcan be read by driving RD# low. \nWhen in synchronous mode, data is transferred\n on every clock that RXF# and RD# are both \nlow. Note that the OE# pin must be driven low \nat least 1 clock period before asserting RD# low.\np.15 Table 3.7"
 		(exclude_from_sim no)
-		(at 76.2 162.56 0)
+		(at 99.822 157.099 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -3146,7 +3146,7 @@
 	)
 	(polyline
 		(pts
-			(xy 207.01 110.49) (xy 241.3 58.42)
+			(xy 207.01 110.49) (xy 242.316 59.69)
 		)
 		(stroke
 			(width 0.254)
@@ -3187,7 +3187,7 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 146.05) (xy 261.62 168.91)
+			(xy 222.25 146.05) (xy 261.366 168.402)
 		)
 		(stroke
 			(width 0.254)
@@ -3218,7 +3218,7 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 140.97) (xy 261.62 127)
+			(xy 222.25 140.97) (xy 261.366 127.762)
 		)
 		(stroke
 			(width 0.254)
@@ -3309,7 +3309,7 @@
 	)
 	(polyline
 		(pts
-			(xy 151.13 146.05) (xy 157.48 143.51)
+			(xy 150.876 146.812) (xy 157.48 143.51)
 		)
 		(stroke
 			(width 0.254)
@@ -3400,7 +3400,7 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 138.43) (xy 261.62 111.76)
+			(xy 222.25 138.43) (xy 261.62 112.014)
 		)
 		(stroke
 			(width 0.254)
@@ -3642,7 +3642,7 @@
 	)
 	(polyline
 		(pts
-			(xy 233.68 134.62) (xy 252.73 95.25)
+			(xy 233.68 134.62) (xy 252.476 94.742)
 		)
 		(stroke
 			(width 0.254)
@@ -3793,7 +3793,7 @@
 	)
 	(polyline
 		(pts
-			(xy 30.48 257.81) (xy 35.56 226.06)
+			(xy 35.56 258.572) (xy 35.56 226.06)
 		)
 		(stroke
 			(width 0.254)
@@ -3874,7 +3874,7 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 143.51) (xy 260.35 144.78)
+			(xy 222.25 143.51) (xy 261.366 143.51)
 		)
 		(stroke
 			(width 0.254)
@@ -3905,7 +3905,7 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 148.59) (xy 261.62 190.5)
+			(xy 222.25 148.59) (xy 261.366 189.992)
 		)
 		(stroke
 			(width 0.254)
@@ -3926,7 +3926,7 @@
 	)
 	(polyline
 		(pts
-			(xy 222.25 152.4) (xy 261.62 222.25)
+			(xy 222.25 152.4) (xy 261.366 211.582)
 		)
 		(stroke
 			(width 0.254)

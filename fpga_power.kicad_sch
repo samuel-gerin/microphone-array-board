@@ -4898,9 +4898,9 @@
 	)
 	(rectangle
 		(start 18.796 148.59)
-		(end 97.536 193.294)
+		(end 73.152 179.578)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -4911,9 +4911,9 @@
 	)
 	(rectangle
 		(start 111.506 166.624)
-		(end 164.846 185.674)
+		(end 149.098 179.07)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 255 255 0 1)
 		)
@@ -4936,10 +4936,10 @@
 	)
 	(text "ELECTRICAL\nCHARACTERISTICS:\nThe Xilinx Power Estimator (XPE) \ntool is used to estimate the \ncurrent on each power rail. "
 		(exclude_from_sim no)
-		(at 113.03 176.53 0)
+		(at 112.776 172.847 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -4948,10 +4948,10 @@
 	)
 	(text "DESIGN NOTE:\nThe recommended power-on sequence is \nVCCINT > VCCBRAM > VCCAUX > VCCO \nto achieve minimum current draw and \nensure that the I/Os are 3-stated at power-on.\nThe recommended power-off sequence is the\nreverse of the power-on sequence. If VCCINT and \nVCCBRAM have the same recommended voltage \nlevels then both can be powered by the same \nsupply and ramped simultaneously. If VCCAUX and \nVCCO have the same recommended voltage levels \nthen both can be powered by the same supply and\n ramped simultaneously.\nDS189"
 		(exclude_from_sim no)
-		(at 20.32 171.45 0)
+		(at 20.066 164.084 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)

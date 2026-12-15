@@ -6043,9 +6043,9 @@
 	)
 	(rectangle
 		(start 34.036 149.352)
-		(end 100.076 167.132)
+		(end 81.788 161.798)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -6055,10 +6055,10 @@
 		(uuid "0148e673-936a-4e4e-8938-5e8e7d2c7f38")
 	)
 	(rectangle
-		(start 26.67 31.75)
-		(end 85.344 53.848)
+		(start 46.228 37.211)
+		(end 85.344 51.689)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -6068,10 +6068,10 @@
 		(uuid "01d0779d-985a-4e54-baa6-4dd616e1964c")
 	)
 	(rectangle
-		(start 27.178 56.642)
+		(start 46.99 63.754)
 		(end 85.852 76.2)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -6081,10 +6081,10 @@
 		(uuid "3a562d02-7fb4-49af-b69b-ef4acb920c3a")
 	)
 	(rectangle
-		(start 26.416 79.502)
+		(start 46.736 85.598)
 		(end 92.456 96.012)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -6094,10 +6094,10 @@
 		(uuid "b322fcc3-a64b-4505-9d1d-b9f5ad64b2d2")
 	)
 	(rectangle
-		(start 16.51 99.822)
-		(end 101.6 137.922)
+		(start 44.958 99.822)
+		(end 101.6 124.46)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -6108,10 +6108,10 @@
 	)
 	(text "DESIGN NOTE:\nWhen PROGRAM_B is pulsed Low, the FPGA \nconfiguration is cleared and a new\nconfiguration sequence is initiated.\nUG470 Table 2-4"
 		(exclude_from_sim no)
-		(at 35.56 158.75 0)
+		(at 35.306 155.575 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -6130,10 +6130,10 @@
 	)
 	(text "DESIGN NOTE\nFor SPI: Connect the FPGA FCS_B to the\nflash device chip-select input and connect to \nan external ≤ 4.7 kΩ pull-up resistor to VCCO_14.\nFor SPI x4: Connect D02 to the SPI flash quad data \nbit 2 output (DQ2/W#/WP#/IO2) pin and connect to an\nexternal 4.7kohm pull-up resistor to VCCO_14.\nConnect D03 to the SPI flash quad data bit\n3 output (DQ3/HOLD#/IO3) pin and connect to an\nexternal 4.7kohm pull-up resistor to VCCO_14.\nUG470 Table 2-4"
 		(exclude_from_sim no)
-		(at 17.78 118.11 0)
+		(at 46.228 112.141 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -6142,10 +6142,10 @@
 	)
 	(text "DESIGN NOTE:\nWhen PUDC_B is Low, internal pull-up \nresistors are enabled on each SelectIO pin\nUG470 Table 2-4"
 		(exclude_from_sim no)
-		(at 27.94 87.63 0)
+		(at 48.006 90.805 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -6154,10 +6154,10 @@
 	)
 	(text "DESIGN NOTE:\nIf the VCCO_0 supply for bank 0 is \nsupplied with 2.5V or 3.3V, then the\nCFGBVS pin must be tied High\nUG470 Table 2-4"
 		(exclude_from_sim no)
-		(at 29.21 66.04 0)
+		(at 48.26 69.977 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -6166,10 +6166,10 @@
 	)
 	(text "DESIGN NOTE:\nIf there is no requirement to use \nthe decryptor key from the volatile \nkey storage area, connect this pin\nto GND or VCCAUX. \nUG470 Table 2-4"
 		(exclude_from_sim no)
-		(at 28.702 42.672 0)
+		(at 47.498 44.45 0)
 		(effects
 			(font
-				(size 1.905 1.905)
+				(size 1.27 1.27)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -6466,7 +6466,7 @@
 	)
 	(polyline
 		(pts
-			(xy 92.71 87.63) (xy 124.46 95.25)
+			(xy 92.456 95.25) (xy 124.46 95.25)
 		)
 		(stroke
 			(width 0.254)
@@ -6587,7 +6587,7 @@
 	)
 	(polyline
 		(pts
-			(xy 101.6 115.57) (xy 120.65 90.17)
+			(xy 101.6 99.822) (xy 120.65 90.17)
 		)
 		(stroke
 			(width 0.254)
@@ -6628,7 +6628,7 @@
 	)
 	(polyline
 		(pts
-			(xy 86.36 44.45) (xy 124.46 44.45)
+			(xy 85.344 44.45) (xy 124.46 44.45)
 		)
 		(stroke
 			(width 0.254)
@@ -6899,7 +6899,7 @@
 	)
 	(polyline
 		(pts
-			(xy 86.36 67.31) (xy 119.38 73.66)
+			(xy 85.852 73.66) (xy 119.38 73.66)
 		)
 		(stroke
 			(width 0.254)
@@ -7070,7 +7070,7 @@
 	)
 	(polyline
 		(pts
-			(xy 101.6 115.57) (xy 124.46 109.22)
+			(xy 101.6 109.22) (xy 124.46 109.22)
 		)
 		(stroke
 			(width 0.254)

@@ -774,9 +774,9 @@
 	)
 	(rectangle
 		(start 67.945 63.5)
-		(end 116.84 76.2)
+		(end 101.981 71.882)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -787,9 +787,9 @@
 	)
 	(rectangle
 		(start 188.595 102.87)
-		(end 234.95 123.19)
+		(end 221.107 117.348)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -800,9 +800,9 @@
 	)
 	(rectangle
 		(start 167.005 131.826)
-		(end 225.425 150.114)
+		(end 207.137 144.272)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 132 132 132 1)
 		)
@@ -812,10 +812,10 @@
 		(uuid "719ff030-06a3-48df-8519-2b0953579daa")
 	)
 	(rectangle
-		(start 167.005 65.786)
-		(end 217.805 84.074)
+		(start 167.005 73.66)
+		(end 202.311 84.074)
 		(stroke
-			(width 1.27)
+			(width 0.762)
 			(type solid)
 			(color 0 0 255 1)
 		)
@@ -839,11 +839,11 @@
 	)
 	(text "DESIGN NOTE:\nTypical stereo application,\nboth mics take turns.\nFPGA should sample at rising\nedge and at falling edge\ncircuit p.10"
 		(exclude_from_sim no)
-		(at 190.5 113.03 0)
+		(at 189.865 110.109 0)
 		(effects
 			(font
-				(size 1.905 1.905)
-				(thickness 0.2381)
+				(size 1.27 1.27)
+				(thickness 0.159)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -852,11 +852,11 @@
 	)
 	(text "LAYOUT NOTE:\nThe capacitor should be placed \nas close to VDD as possible.\np. 10"
 		(exclude_from_sim no)
-		(at 168.91 74.93 0)
+		(at 168.275 78.867 0)
 		(effects
 			(font
-				(size 1.905 1.905)
-				(thickness 0.2381)
+				(size 1.27 1.27)
+				(thickness 0.159)
 				(color 0 0 255 1)
 			)
 			(justify left)
@@ -865,11 +865,11 @@
 	)
 	(text "DESIGN NOTE:\nA termination resistor of about 100Ω \nmay be added to reduce the ringing \nand overshoot on the output\nsignal. p. 10"
 		(exclude_from_sim no)
-		(at 168.91 140.97 0)
+		(at 168.275 138.049 0)
 		(effects
 			(font
-				(size 1.905 1.905)
-				(thickness 0.2381)
+				(size 1.27 1.27)
+				(thickness 0.159)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -878,11 +878,11 @@
 	)
 	(text "DESIGN NOTE:\nAll tests by manufacterer have\nbeen done on 1.8V supply"
 		(exclude_from_sim no)
-		(at 69.85 69.85 0)
+		(at 69.215 67.691 0)
 		(effects
 			(font
-				(size 1.905 1.905)
-				(thickness 0.2381)
+				(size 1.27 1.27)
+				(thickness 0.159)
 				(color 0 0 0 1)
 			)
 			(justify left)
@@ -1297,7 +1297,7 @@
 	)
 	(polyline
 		(pts
-			(xy 142.24 82.55) (xy 167.64 74.93)
+			(xy 142.24 82.55) (xy 167.005 82.55)
 		)
 		(stroke
 			(width 0.254)
@@ -1377,7 +1377,7 @@
 	)
 	(polyline
 		(pts
-			(xy 158.75 127) (xy 186.69 118.11)
+			(xy 158.75 127) (xy 188.595 117.348)
 		)
 		(stroke
 			(width 0.254)
@@ -1388,7 +1388,7 @@
 	)
 	(polyline
 		(pts
-			(xy 160.02 90.17) (xy 186.69 106.68)
+			(xy 160.02 90.17) (xy 188.595 102.87)
 		)
 		(stroke
 			(width 0.254)
