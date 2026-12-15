@@ -6381,7 +6381,7 @@
 	)
 	(rectangle
 		(start 317.5 127)
-		(end 378.46 185.42)
+		(end 384.81 185.42)
 		(stroke
 			(width 1.016)
 			(type solid)
@@ -6830,7 +6830,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 162.56) (xy 72.39 162.56)
+			(xy 82.55 162.56) (xy 72.39 162.56)
 		)
 		(stroke
 			(width 0)
@@ -6950,7 +6950,7 @@
 	)
 	(wire
 		(pts
-			(xy 364.49 154.94) (xy 375.92 154.94)
+			(xy 364.49 154.94) (xy 383.54 154.94)
 		)
 		(stroke
 			(width 0)
@@ -6981,7 +6981,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 165.1) (xy 72.39 165.1)
+			(xy 82.55 165.1) (xy 72.39 165.1)
 		)
 		(stroke
 			(width 0)
@@ -7374,7 +7374,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 160.02) (xy 72.39 160.02)
+			(xy 82.55 160.02) (xy 72.39 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7535,7 +7535,7 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 157.48) (xy 72.39 157.48)
+			(xy 82.55 157.48) (xy 72.39 157.48)
 		)
 		(stroke
 			(width 0)
@@ -8429,7 +8429,7 @@
 			"Ivwf0k1Q8Wqcax8AAAAASUVORK5CYII="
 		)
 	)
-	(label "D00_MOSI"
+	(label "QSPI_IO0"
 		(at 129.54 85.09 0)
 		(effects
 			(font
@@ -8439,8 +8439,8 @@
 		)
 		(uuid "00548548-e0c5-4f0c-95b6-4693444b5d8e")
 	)
-	(label "FPGA_CLK"
-		(at 375.92 154.94 180)
+	(label "FPGA_CLK_12M288"
+		(at 383.54 154.94 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8449,7 +8449,7 @@
 		)
 		(uuid "0423df45-aaeb-419b-87b7-573af22c6a85")
 	)
-	(label "MODE1"
+	(label "CFG_M1"
 		(at 63.5 224.79 0)
 		(effects
 			(font
@@ -8459,8 +8459,8 @@
 		)
 		(uuid "04f200bc-bb3e-47e2-9816-9c8b02715b60")
 	)
-	(label "D03"
-		(at 156.21 92.71 180)
+	(label "QSPI_IO3"
+		(at 158.75 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8469,7 +8469,7 @@
 		)
 		(uuid "080c8e93-2328-432d-ad66-7fa374038291")
 	)
-	(label "FPGA_CLK"
+	(label "FPGA_CLK_12M288"
 		(at 129.54 140.97 0)
 		(effects
 			(font
@@ -8479,7 +8479,7 @@
 		)
 		(uuid "1c6e4374-7a04-4f22-97ce-b1b168e1b566")
 	)
-	(label "TDI"
+	(label "JTAG_TDI"
 		(at 129.54 67.31 0)
 		(effects
 			(font
@@ -8519,7 +8519,7 @@
 		)
 		(uuid "4f85234e-ef93-4b41-9e9d-66e37863e45b")
 	)
-	(label "MODE0"
+	(label "CFG_M0"
 		(at 129.54 59.69 0)
 		(effects
 			(font
@@ -8529,8 +8529,8 @@
 		)
 		(uuid "6c3cbab4-f47c-483e-bf85-dd556e082283")
 	)
-	(label "D02"
-		(at 156.21 90.17 180)
+	(label "QSPI_IO2"
+		(at 158.75 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8549,8 +8549,8 @@
 		)
 		(uuid "756d6a3e-fbf9-4d95-affa-3b9236d3960a")
 	)
-	(label "TCK"
-		(at 76.2 160.02 180)
+	(label "JTAG_TCK"
+		(at 82.55 160.02 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8559,7 +8559,7 @@
 		)
 		(uuid "819f7b06-28b3-45f8-9e2b-25febe688813")
 	)
-	(label "MODE0"
+	(label "CFG_M0"
 		(at 76.2 242.57 0)
 		(effects
 			(font
@@ -8569,7 +8569,7 @@
 		)
 		(uuid "8b8b8930-7cf9-4c87-a7d8-63b4db17f3a4")
 	)
-	(label "TCK"
+	(label "JTAG_TCK"
 		(at 129.54 46.99 0)
 		(effects
 			(font
@@ -8579,8 +8579,8 @@
 		)
 		(uuid "9020f71f-02c6-432d-8d0b-98697257d6b6")
 	)
-	(label "TDO"
-		(at 76.2 162.56 180)
+	(label "JTAG_TDO"
+		(at 82.55 162.56 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8589,8 +8589,8 @@
 		)
 		(uuid "a08b3738-58f0-4885-abc9-c54971db1b3e")
 	)
-	(label "TDI"
-		(at 76.2 165.1 180)
+	(label "JTAG_TDI"
+		(at 82.55 165.1 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8599,7 +8599,7 @@
 		)
 		(uuid "a35f1739-c423-44d6-8d8a-2b769915b216")
 	)
-	(label "MODE2"
+	(label "CFG_M2"
 		(at 52.07 224.79 0)
 		(effects
 			(font
@@ -8609,7 +8609,7 @@
 		)
 		(uuid "bb7c64d5-b30a-48a0-a71f-239d7b69a2df")
 	)
-	(label "TDO"
+	(label "JTAG_TDO"
 		(at 129.54 69.85 0)
 		(effects
 			(font
@@ -8639,7 +8639,7 @@
 		)
 		(uuid "cd550b76-dc00-4e71-bc81-92f48f772833")
 	)
-	(label "D01_DIN"
+	(label "QSPI_IO1"
 		(at 129.54 87.63 0)
 		(effects
 			(font
@@ -8649,7 +8649,7 @@
 		)
 		(uuid "cd875dff-87ae-4e5d-911c-663fcb6b50ed")
 	)
-	(label "TMS"
+	(label "JTAG_TMS"
 		(at 129.54 80.01 0)
 		(effects
 			(font
@@ -8679,7 +8679,7 @@
 		)
 		(uuid "e065ae3b-97db-4423-988c-687bb1a5699d")
 	)
-	(label "MODE2"
+	(label "CFG_M2"
 		(at 129.54 72.39 0)
 		(effects
 			(font
@@ -8699,8 +8699,8 @@
 		)
 		(uuid "ee83c9fc-6548-4ec5-b4c8-bada5a0ae6af")
 	)
-	(label "TMS"
-		(at 76.2 157.48 180)
+	(label "JTAG_TMS"
+		(at 82.55 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8709,7 +8709,7 @@
 		)
 		(uuid "f0b61c2b-11a9-4489-a028-b9fd1e654e78")
 	)
-	(label "MODE1"
+	(label "CFG_M1"
 		(at 129.54 62.23 0)
 		(effects
 			(font
