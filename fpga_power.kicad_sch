@@ -4934,6 +4934,19 @@
 		)
 		(uuid "3e5fddd4-21be-44eb-96fb-0981c6827f6b")
 	)
+	(text "FPGA Power"
+		(exclude_from_sim no)
+		(at 150.876 22.098 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.524)
+				(bold yes)
+				(color 132 0 0 1)
+			)
+		)
+		(uuid "addf5634-0dff-4829-8a1a-8f2737819e2a")
+	)
 	(text "ELECTRICAL\nCHARACTERISTICS:\nThe Xilinx Power Estimator (XPE) \ntool is used to estimate the \ncurrent on each power rail. "
 		(exclude_from_sim no)
 		(at 112.776 172.847 0)
