@@ -389,7 +389,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d9a8b9b0-d6df-4385-b36e-b5211925a64f")
-		(property "Sheetname" "IO"
+		(property "Sheetname" "USB Controller"
 			(at 172.72 94.5384 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -400,7 +400,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "io.kicad_sch"
+		(property "Sheetfile" "usb_controller.kicad_sch"
 			(at 172.72 117.4246 0)
 			(show_name no)
 			(do_not_autoplace no)
