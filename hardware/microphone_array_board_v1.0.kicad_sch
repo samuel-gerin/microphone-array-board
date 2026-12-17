@@ -198,7 +198,7 @@
 		)
 		(uuid "9217fdf5-e254-4e3b-9e01-0ce7322da7da")
 	)
-	(text "TO DO\n\nFPGA USER PINS\n[ ] 4 LEDs on K15, L15, M15, N15: pin > 1k > LED > GND\n    LED_TX, LED_RX, LED_HEARTBEAT, LED_STATUS\n[ ] Pmod header, 2x6 female right angle, do not populate\n    1=C15 2=D15 3=E15 4=F15 / 7=C14 8=E14 9=F14 10=G14\n    5,11=GND  6,12=+3V3  200R series on each I/O\n[ ] Test points as bare pads:\n    +3V3, +1V8, +1V0, VBUS, 3x GND\n    DONE, INIT_B, FPGA_CLK_12M288, FT_CLK_60M\n    MIC_12_CLK, MIC_12_DATA\n[ ] Optional: 33R series on mic clocks\n[ ] No-connect flags on unused pins\n\nCLEAN-UP\n[ ] Footprints and LCSC numbers: passives, J1, J2, SW1, Y1, ferrites\n[ ] PWR_FLAG on GND and VBUS\n[ ] ERC pin map: Unspecified = no error\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n[ ] 5V input and protection\n[ ] Regulators: 1V0, 1V8, 3V3\n[ ] Power-up order: 1V0 > 1V8 > 3V3 (DS189)\n[ ] Clean 1V8 branch for the mics\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
+	(text "TO DO\n\nCLEAN-UP\n[ ] Footprints and LCSC numbers: passives, J1, J2, SW1, Y1, ferrites\n[ ] PWR_FLAG on GND and VBUS\n[ ] ERC pin map: Unspecified = no error\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n[ ] 5V input and protection\n[ ] Regulators: 1V0, 1V8, 3V3\n[ ] Power-up order: 1V0 > 1V8 > 3V3 (DS189)\n[ ] Clean 1V8 branch for the mics\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
 		(exclude_from_sim no)
 		(at 213.614 94.742 0)
 		(effects
