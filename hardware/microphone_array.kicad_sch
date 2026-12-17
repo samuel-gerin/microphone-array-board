@@ -5,6 +5,129 @@
 	(uuid "dd6b2c9d-dd43-4f6f-b08d-d875621ae660")
 	(paper "A3")
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -786,6 +909,19 @@
 		(uuid "0135fe64-56da-4b7b-b46a-a130a4ca9e83")
 	)
 	(rectangle
+		(start 189.23 87.63)
+		(end 229.362 100.076)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "10a53672-f89e-431b-94eb-cd6b46f02bea")
+	)
+	(rectangle
 		(start 188.595 102.87)
 		(end 221.107 117.348)
 		(stroke
@@ -836,6 +972,19 @@
 			)
 		)
 		(uuid "48e963a6-e239-40ff-81a8-9d03e4063aec")
+	)
+	(text "DESIGN NOTE:\nTestpoint on CLK line only since\nDATA line a probe can be used on \nresistor leg.\nThis is"
+		(exclude_from_sim no)
+		(at 190.5 93.853 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.159)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "7790dc07-5d00-49a4-a9bb-a831eb9d424f")
 	)
 	(text "DESIGN NOTE:\nTypical stereo application,\nboth mics take turns.\nFPGA should sample at rising\nedge and at falling edge\ncircuit p.10"
 		(exclude_from_sim no)
@@ -914,10 +1063,22 @@
 		(uuid "24be6c30-113c-449d-b770-675f7218099c")
 	)
 	(junction
+		(at 306.07 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32c84fa5-a0d3-41c4-83d7-4133f3a27859")
+	)
+	(junction
 		(at 285.75 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3db3fdc1-5b90-47dd-abe0-c075f876b384")
+	)
+	(junction
+		(at 306.07 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3ec18774-36b4-4668-b50d-589eb057bb67")
 	)
 	(junction
 		(at 162.56 115.57)
@@ -950,6 +1111,12 @@
 		(uuid "81704dca-e75d-40c1-81cd-1ba6888c1f35")
 	)
 	(junction
+		(at 156.21 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "85312310-edb4-440d-a24f-fd714622b72d")
+	)
+	(junction
 		(at 135.89 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -972,6 +1139,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb5b5526-fcad-4a94-80f3-67f8d9fffc9c")
+	)
+	(junction
+		(at 156.21 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de3a83cd-a8e7-44fd-a2cd-c8a39ef8c852")
 	)
 	(junction
 		(at 285.75 210.82)
@@ -1217,7 +1390,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 185.42) (xy 162.56 185.42)
+			(xy 146.05 185.42) (xy 156.21 185.42)
 		)
 		(stroke
 			(width 0)
@@ -1304,6 +1477,16 @@
 			(type dot)
 		)
 		(uuid "4b86a413-28f2-4262-8423-cb7925ba37ec")
+	)
+	(wire
+		(pts
+			(xy 156.21 185.42) (xy 162.56 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e3cd10d-727f-467e-9a07-8bad11d283fe")
 	)
 	(wire
 		(pts
@@ -1479,7 +1662,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 96.52) (xy 162.56 96.52)
+			(xy 146.05 96.52) (xy 156.21 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1506,6 +1689,16 @@
 			(type default)
 		)
 		(uuid "704c572a-5acd-44d0-aa0f-e91eb5a3af4c")
+	)
+	(wire
+		(pts
+			(xy 306.07 185.42) (xy 312.42 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "715142ad-7141-496a-a381-d6919511d1b8")
 	)
 	(wire
 		(pts
@@ -1589,7 +1782,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 185.42) (xy 312.42 185.42)
+			(xy 295.91 185.42) (xy 306.07 185.42)
 		)
 		(stroke
 			(width 0)
@@ -1859,6 +2052,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 96.52) (xy 162.56 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bee63319-e6b5-43bc-93a7-2cfd2606f89a")
+	)
+	(wire
+		(pts
 			(xy 162.56 96.52) (xy 162.56 115.57)
 		)
 		(stroke
@@ -1939,7 +2142,7 @@
 	)
 	(wire
 		(pts
-			(xy 295.91 101.6) (xy 312.42 101.6)
+			(xy 295.91 101.6) (xy 306.07 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2106,6 +2309,16 @@
 			(type default)
 		)
 		(uuid "f26acd8a-d871-4d2f-9431-2c5834b91d9a")
+	)
+	(wire
+		(pts
+			(xy 306.07 101.6) (xy 312.42 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f37e1a93-fa90-4609-b944-77657c872016")
 	)
 	(wire
 		(pts
@@ -2613,6 +2826,85 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "096a49f7-8577-4140-9b06-b6f2148fda50")
+		(property "Reference" "TP2"
+			(at 157.988 182.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 158.75 183.3879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61f56892-f593-4c33-a446-5a4719e5919b")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -4328,6 +4620,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 306.07 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6fd8aca8-4acd-42cf-a4ff-75992448b8f5")
+		(property "Reference" "TP4"
+			(at 307.848 182.626 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 308.61 183.3879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 311.15 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 306.07 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1e99dec-09bf-4d8a-9439-30810c4631a0")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 306.07 215.9 0)
 		(unit 1)
@@ -4572,6 +4943,85 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
 					(reference "MK3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 156.21 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85f351c4-674d-4ac5-9a2f-366c2acfac44")
+		(property "Reference" "TP1"
+			(at 157.988 93.726 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 158.75 94.4879 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 156.21 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0feebbef-e0c3-4555-a215-498dbe82106a")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -5293,6 +5743,85 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
 					(reference "MK5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 306.07 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9dfa8ce1-f2ca-4438-88c1-d2d9ce23c08e")
+		(property "Reference" "TP3"
+			(at 307.848 98.806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 308.61 99.5679 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 311.15 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 306.07 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d2b7e25-c36b-4691-80c6-2243c659d0d6")
+		)
+		(instances
+			(project "microphone_array_board_v1.0"
+				(path "/bc260555-0949-4146-9102-36c76c32e8e0/32cbc86e-53c8-4a2b-8ab1-e8590700031b"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
