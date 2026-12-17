@@ -316,7 +316,7 @@
         "name": "+5V",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
-        "schematic_color": "rgb(0, 255, 255)",
+        "schematic_color": "rgb(255, 0, 255)",
         "tuning_profile": "",
         "wire_width": 18
       },
@@ -360,6 +360,10 @@
       {
         "netclass": "+5V",
         "pattern": "VBUS"
+      },
+      {
+        "netclass": "+5V",
+        "pattern": "+5V"
       }
     ]
   },
@@ -504,7 +508,7 @@
         "uuid": "bc260555-0949-4146-9102-36c76c32e8e0"
       }
     ],
-    "used_designators": "P1,#PWR1-122,FB1-3,Y1-2,X1,MK1-8,U1-5,C1-70,D1-6,R1-55,TP1-8,SW1,J1-4",
+    "used_designators": "P1,#PWR1-124,FB1-3,Y1-2,X1,MK1-8,U1-5,C1-70,D1-6,R1-55,TP1-8,SW1,J1-4",
     "variants": []
   },
   "sheets": [
