@@ -2974,9 +2974,9 @@
 		)
 		(uuid "70bef64f-ba96-4fb1-8ff3-302441960999")
 	)
-	(text "Red LED voltage drop : 1.8V\n(24V-1.8V)/10k ohm = 22mA\n(5V-1.8V)/1k5ohm = 21mA\n(3.3V-1.8V)/660ohm = 21mA"
+	(text "Red LED voltage drop : 1.8V\n(5V-1.8V)/1k5ohm = 21mA\n(3.3V-1.8V)/660ohm = 21mA"
 		(exclude_from_sim no)
-		(at 91.44 210.058 0)
+		(at 90.932 213.36 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5232,7 +5232,7 @@
 				)
 			)
 		)
-		(property "Value" "FerriteBead"
+		(property "Value" "600R 0.5A"
 			(at 237.4392 195.58 90)
 			(show_name no)
 			(do_not_autoplace no)
