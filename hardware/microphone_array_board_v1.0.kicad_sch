@@ -603,6 +603,17 @@
 		)
 		(uuid "5909d49b-60cc-42a4-b631-6ae615cb46b0")
 	)
+	(text "Recheck everything every value!\nCheck for additional circuitry\nCheck space on board and determine USB port\npackage sizes of everything\nSelect components\nStackup etc.\nstart designing"
+		(exclude_from_sim no)
+		(at 214.122 126.492 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5919af50-2298-4bc4-86cf-19b364bf7879")
+	)
 	(text "LAYOUT NOTE:\nExample text for\ncritical layout \nguidelines."
 		(exclude_from_sim no)
 		(at 146.05 185.42 0)
