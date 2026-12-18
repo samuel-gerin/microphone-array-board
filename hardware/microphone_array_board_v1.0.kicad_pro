@@ -596,6 +596,10 @@
       {
         "netclass": "+5V",
         "pattern": "+5V"
+      },
+      {
+        "netclass": "+1V8",
+        "pattern": "+1V8_MIC"
       }
     ]
   },
@@ -740,7 +744,7 @@
         "uuid": "bc260555-0949-4146-9102-36c76c32e8e0"
       }
     ],
-    "used_designators": "J1-4,SW1,TP1-8,R1-60,C1-77,D1-6,U1-8,MK1-8,X1,Y1-2,#PWR1-143,L1-3,FB1-3,P1",
+    "used_designators": "Q1,J1-4,SW1,TP1-8,TP48-53,TP56-57,R1-66,C1-77,D1-6,D9-15,U1-8,MK1-8,X1,Y1-2,#PWR1-167,L1-3,FB1-4,P1",
     "variants": []
   },
   "sheets": [
