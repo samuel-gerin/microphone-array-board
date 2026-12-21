@@ -11475,7 +11475,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 384.81 66.548 90)
 			(hide yes)
 			(show_name no)
@@ -11715,7 +11715,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 393.192 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -12033,7 +12033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 369.062 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -12112,7 +12112,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 356.87 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -12183,7 +12183,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "R_LED"
 			(at 309.88 72.7074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12194,7 +12194,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 306.07 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -12284,7 +12284,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.81 90.678 90)
 			(hide yes)
 			(show_name no)
@@ -12598,7 +12598,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 384.81 64.008 90)
 			(hide yes)
 			(show_name no)
@@ -12680,7 +12680,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 129.2352 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -12988,7 +12988,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "R_LED"
 			(at 330.2 72.7074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12999,7 +12999,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 326.39 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13247,7 +13247,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 356.87 69.088 90)
 			(hide yes)
 			(show_name no)
@@ -14187,7 +14187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 369.57 153.9748 0)
 			(hide yes)
 			(show_name no)
@@ -14345,7 +14345,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 140.208 49.53 90)
 			(hide yes)
 			(show_name no)
@@ -14427,7 +14427,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 304.292 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -14496,7 +14496,7 @@
 				)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "R_LED"
 			(at 122.428 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14506,7 +14506,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 119.38 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14678,7 +14678,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mic_array:OSC-SMD_4P-L3.2-W2.5-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 298.1452 227.33 0)
 			(hide yes)
 			(show_name no)
@@ -14757,7 +14757,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 248.92 173.228 90)
 			(hide yes)
 			(show_name no)
@@ -14836,7 +14836,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.81 55.118 90)
 			(hide yes)
 			(show_name no)
@@ -14994,7 +14994,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 123.19 136.398 90)
 			(hide yes)
 			(show_name no)
@@ -15283,7 +15283,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 123.19 118.618 90)
 			(hide yes)
 			(show_name no)
@@ -15444,7 +15444,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 324.612 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -15680,7 +15680,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_LCC:PLCC-84_29.3x29.3mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 331.47 221.488 90)
 			(hide yes)
 			(show_name no)
@@ -15829,7 +15829,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "R_LED"
 			(at 320.04 72.7074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15840,7 +15840,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 316.23 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -15930,7 +15930,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 137.16 121.158 90)
 			(hide yes)
 			(show_name no)
@@ -16009,7 +16009,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 248.92 163.068 90)
 			(hide yes)
 			(show_name no)
@@ -16088,7 +16088,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 356.87 64.008 90)
 			(hide yes)
 			(show_name no)
@@ -16905,7 +16905,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 248.92 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -17139,7 +17139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 377.19 173.228 90)
 			(hide yes)
 			(show_name no)
@@ -17300,7 +17300,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 380.492 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -17379,7 +17379,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 356.87 66.548 90)
 			(hide yes)
 			(show_name no)
@@ -17659,7 +17659,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 384.81 61.468 90)
 			(hide yes)
 			(show_name no)
@@ -18012,7 +18012,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 318.77 170.688 90)
 			(hide yes)
 			(show_name no)
@@ -18168,7 +18168,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 86.36 103.378 90)
 			(hide yes)
 			(show_name no)
@@ -18248,7 +18248,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 318.77 168.148 90)
 			(hide yes)
 			(show_name no)
@@ -18718,7 +18718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 377.19 168.148 90)
 			(hide yes)
 			(show_name no)
@@ -18868,7 +18868,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED"
+		(property "Value" "R_LED"
 			(at 299.72 72.7074 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18879,7 +18879,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 295.91 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -18969,7 +18969,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 248.92 178.308 90)
 			(hide yes)
 			(show_name no)
@@ -19051,7 +19051,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 294.132 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -19130,7 +19130,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 123.19 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -19209,7 +19209,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 384.81 69.088 90)
 			(hide yes)
 			(show_name no)
@@ -19369,7 +19369,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 314.452 60.96 90)
 			(hide yes)
 			(show_name no)

@@ -2974,7 +2974,7 @@
 		)
 		(uuid "70bef64f-ba96-4fb1-8ff3-302441960999")
 	)
-	(text "Red LED voltage drop : 1.8V\n(5V-1.8V)/1k5ohm = 21mA\n(3.3V-1.8V)/660ohm = 21mA"
+	(text "Red LED voltage drop : 1.8V\n(5V-1.8V)/1k5ohm = 2.1mA\n(3.3V-1.8V)/660ohm = 2.2mA"
 		(exclude_from_sim no)
 		(at 90.932 213.36 0)
 		(effects
@@ -4618,7 +4618,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5000_Miniature"
+		(property "Footprint" ""
 			(at 189.23 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -4845,7 +4845,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 313.3852 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -4927,7 +4927,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 246.0752 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5324,7 +5324,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5001_Miniature"
+		(property "Footprint" ""
 			(at 189.23 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -5516,7 +5516,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 111.252 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -5929,7 +5929,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 247.3452 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -6123,7 +6123,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" ""
 			(at 116.84 173.9899 0)
 			(hide yes)
 			(show_name no)
@@ -6678,7 +6678,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 289.052 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -6760,7 +6760,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5000_Miniature"
+		(property "Footprint" ""
 			(at 189.23 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -6872,7 +6872,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5000_Miniature"
+		(property "Footprint" ""
 			(at 189.23 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -7380,7 +7380,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 289.052 138.43 90)
 			(hide yes)
 			(show_name no)
@@ -7537,7 +7537,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 278.13 112.268 90)
 			(hide yes)
 			(show_name no)
@@ -7616,7 +7616,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 278.13 173.228 90)
 			(hide yes)
 			(show_name no)
@@ -7698,7 +7698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 246.0752 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7780,7 +7780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5000_Miniature"
+		(property "Footprint" ""
 			(at 189.23 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -7971,7 +7971,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5000_Miniature"
+		(property "Footprint" ""
 			(at 189.23 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -8445,7 +8445,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_10x12.5"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 192.7352 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -8478,7 +8478,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22469994"
+		(property "LCSC" ""
 			(at 195.58 99.4409 0)
 			(hide yes)
 			(show_name no)
@@ -8792,7 +8792,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 278.13 142.748 90)
 			(hide yes)
 			(show_name no)
@@ -8874,7 +8874,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 280.3652 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -9123,7 +9123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 289.052 99.06 90)
 			(hide yes)
 			(show_name no)
@@ -9364,7 +9364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 289.052 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -9446,7 +9446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 301.9552 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -9528,7 +9528,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 289.052 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -9721,7 +9721,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22843"
+		(property "LCSC" ""
 			(at 130.81 173.9899 0)
 			(hide yes)
 			(show_name no)
@@ -10076,7 +10076,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 246.0752 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -10410,7 +10410,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 301.9552 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10650,7 +10650,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "JLCPCB:TestPoint_Keystone_5001_Miniature"
+		(property "Footprint" ""
 			(at 189.23 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -10998,7 +10998,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 289.052 158.75 90)
 			(hide yes)
 			(show_name no)
@@ -11080,7 +11080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SOT-563-6_L1.6-W1.2-P0.5-LS1.6-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 301.9552 106.68 0)
 			(hide yes)
 			(show_name no)

@@ -6538,7 +6538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 90.17 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -6619,7 +6619,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 141.2748 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -6778,7 +6778,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 232.41 159.258 90)
 			(hide yes)
 			(show_name no)
@@ -7329,7 +7329,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 317.1952 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -7408,7 +7408,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.96 121.158 90)
 			(hide yes)
 			(show_name no)
@@ -7726,7 +7726,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 128.5748 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -7966,7 +7966,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 84.1248 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -8407,7 +8407,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 84.1248 254 0)
 			(hide yes)
 			(show_name no)
@@ -8487,7 +8487,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 90.17 118.618 90)
 			(hide yes)
 			(show_name no)
@@ -8569,7 +8569,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 108.2548 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -8648,7 +8648,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 232.41 154.178 90)
 			(hide yes)
 			(show_name no)
@@ -9121,7 +9121,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 47.2948 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -9203,7 +9203,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 156.5148 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -9283,7 +9283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 311.15 116.078 90)
 			(hide yes)
 			(show_name no)
@@ -9521,7 +9521,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.36 106.3752 0)
 			(hide yes)
 			(show_name no)
@@ -9761,7 +9761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.5252 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -9843,7 +9843,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 115.8748 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -9923,7 +9923,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 268.732 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -10082,7 +10082,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 303.022 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -10321,7 +10321,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 120.9548 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -10402,7 +10402,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 36.5252 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -10922,7 +10922,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 259.842 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -11004,7 +11004,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 47.2948 248.92 0)
 			(hide yes)
 			(show_name no)
@@ -11083,7 +11083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 256.54 161.798 90)
 			(hide yes)
 			(show_name no)
@@ -11243,7 +11243,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "mic_array:SOP-8_L5.3-W5.3-P1.27-LS8.0-BL"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 104.4448 228.6 0)
 			(hide yes)
 			(show_name no)
@@ -11920,7 +11920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 256.54 146.558 90)
 			(hide yes)
 			(show_name no)
