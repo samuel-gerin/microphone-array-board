@@ -5248,7 +5248,7 @@
 		(uuid "6e50efb5-f529-4204-b834-69a5374567c9")
 	)
 	(junction
-		(at 78.74 59.69)
+		(at 73.66 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f1f0e67-d973-4885-ba69-28e5ef43a8c2")
@@ -5548,7 +5548,7 @@
 		(uuid "d2f95b44-bb97-4baa-a898-a555a4ada725")
 	)
 	(junction
-		(at 60.96 80.01)
+		(at 54.61 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d55c32b2-5a24-4860-b494-c21253dee4cd")
@@ -5717,7 +5717,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 67.31) (xy 91.44 67.31)
+			(xy 73.66 67.31) (xy 91.44 67.31)
 		)
 		(stroke
 			(width 0)
@@ -5797,7 +5797,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 88.9) (xy 73.66 88.9)
+			(xy 54.61 88.9) (xy 73.66 88.9)
 		)
 		(stroke
 			(width 0)
@@ -6727,7 +6727,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 59.69) (xy 78.74 59.69)
+			(xy 69.85 59.69) (xy 91.44 59.69)
 		)
 		(stroke
 			(width 0)
@@ -7287,7 +7287,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 80.01) (xy 60.96 80.01)
+			(xy 54.61 80.01) (xy 73.66 80.01)
 		)
 		(stroke
 			(width 0)
@@ -7537,16 +7537,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 59.69) (xy 91.44 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4771d96-497f-4349-8256-e52d4213bad6")
-	)
-	(wire
-		(pts
 			(xy 166.37 64.77) (xy 166.37 67.31)
 		)
 		(stroke
@@ -7607,7 +7597,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 87.63) (xy 60.96 88.9)
+			(xy 54.61 87.63) (xy 54.61 88.9)
 		)
 		(stroke
 			(width 0)
@@ -7637,7 +7627,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 80.01) (xy 58.42 77.47)
+			(xy 52.07 80.01) (xy 52.07 77.47)
 		)
 		(stroke
 			(width 0)
@@ -7657,7 +7647,7 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 80.01) (xy 58.42 80.01)
+			(xy 54.61 80.01) (xy 52.07 80.01)
 		)
 		(stroke
 			(width 0)
@@ -8286,7 +8276,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µ"
+		(property "Value" "47µ 1210"
 			(at 249.428 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9697,7 +9687,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 78.74 63.5 0)
+		(at 73.66 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9708,7 +9698,7 @@
 		(fields_autoplaced yes)
 		(uuid "40b22a95-ef2c-463b-9b7c-05a6f0d7204e")
 		(property "Reference" "C9"
-			(at 82.55 62.2299 0)
+			(at 77.47 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9718,8 +9708,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µ"
-			(at 82.55 64.7699 0)
+		(property "Value" "47µ 1210"
+			(at 77.47 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9730,7 +9720,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 79.7052 67.31 0)
+			(at 74.6252 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9741,7 +9731,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 63.5 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9752,7 +9742,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 78.74 63.5 0)
+			(at 73.66 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10120,7 +10110,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µ"
+		(property "Value" "47µ 1210"
 			(at 200.66 48.2599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10845,7 +10835,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µ"
+		(property "Value" "47µ 1210"
 			(at 250.19 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11543,7 +11533,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 60.96 83.82 0)
+		(at 54.61 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11554,7 +11544,7 @@
 		(fields_autoplaced yes)
 		(uuid "a6e14b60-6864-40e1-9689-b1c30643aa38")
 		(property "Reference" "C12"
-			(at 64.77 82.5499 0)
+			(at 58.42 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11564,8 +11554,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100µ"
-			(at 64.77 85.0899 0)
+		(property "Value" "100µ 1210"
+			(at 58.42 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11576,7 +11566,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 61.9252 87.63 0)
+			(at 55.5752 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11587,7 +11577,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 60.96 83.82 0)
+			(at 54.61 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11598,7 +11588,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 60.96 83.82 0)
+			(at 54.61 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12301,7 +12291,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µ"
+		(property "Value" "47µ 1210"
 			(at 249.682 61.468 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12625,7 +12615,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "47µ"
+		(property "Value" "47µ 1210"
 			(at 249.174 75.438 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13096,7 +13086,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V0")
-		(at 58.42 77.47 0)
+		(at 52.07 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13107,7 +13097,7 @@
 		(fields_autoplaced yes)
 		(uuid "f1e68f83-e6c4-4ebd-ba31-9722554830c6")
 		(property "Reference" "#PWR034"
-			(at 58.42 81.28 0)
+			(at 52.07 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13118,7 +13108,7 @@
 			)
 		)
 		(property "Value" "+1V0"
-			(at 58.42 72.39 0)
+			(at 52.07 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13128,7 +13118,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13139,7 +13129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13150,7 +13140,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V0\""
-			(at 58.42 77.47 0)
+			(at 52.07 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -603,9 +603,9 @@
 		)
 		(uuid "5909d49b-60cc-42a4-b631-6ae615cb46b0")
 	)
-	(text "Recheck everything every value!\nCheck for additional circuitry\nCheck space on board and determine USB port\npackage sizes of everything\nSelect components\nStackup etc.\nstart designing"
+	(text "Recheck everything every value! Especially protection circuitry\nCheck for additional circuitry\nCheck space on board and determine USB port\npackage sizes of everything\nSelect components\nStackup etc.\nstart designing"
 		(exclude_from_sim no)
-		(at 214.122 126.492 0)
+		(at 194.818 128.27 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -627,9 +627,9 @@
 		)
 		(uuid "9217fdf5-e254-4e3b-9e01-0ce7322da7da")
 	)
-	(text "TO DO\n\nCLEAN-UP\n[ ] Footprints and LCSC numbers: passives, J1, J2, SW1, Y1, ferrites\n[ ] PWR_FLAG on GND and VBUS\n[ ] ERC pin map: Unspecified = no error\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n[ ] 5V input and protection\n[ ] Regulators: 1V0, 1V8, 3V3\n[ ] Power-up order: 1V0 > 1V8 > 3V3 (DS189)\n[ ] Clean 1V8 branch for the mics\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
+	(text "TO DO\n\n- electornic fuse\n- powergood signal to FPGA to check if rails are up\n- piezzo sounder for mic test\n- Hardware functional safety (IEC 61508-2, ISO 26262) and EMC/EMI certification\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
 		(exclude_from_sim no)
-		(at 213.614 94.742 0)
+		(at 194.31 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -850,16 +850,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 78.74) (xy 83.82 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad9eb8d8-fde7-48dd-adf6-3a492c727899")
-	)
-	(wire
-		(pts
 			(xy 66.04 114.3) (xy 90.17 114.3)
 		)
 		(stroke
@@ -887,6 +877,16 @@
 			(type default)
 		)
 		(uuid "c6b109ca-03a4-4aba-a0c9-b082990f358e")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbec599e-cbb0-4c4d-90f7-3ea893f88a43")
 	)
 	(wire
 		(pts
