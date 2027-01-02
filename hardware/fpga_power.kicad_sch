@@ -4897,6 +4897,19 @@
 		)
 	)
 	(rectangle
+		(start 238.76 120.65)
+		(end 283.21 133.35)
+		(stroke
+			(width 0.762)
+			(type solid)
+			(color 132 132 132 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3d2e32d9-610f-4996-925d-9bc6b74e51f7")
+	)
+	(rectangle
 		(start 18.796 148.59)
 		(end 73.152 179.578)
 		(stroke
@@ -4933,6 +4946,18 @@
 			)
 		)
 		(uuid "3e5fddd4-21be-44eb-96fb-0981c6827f6b")
+	)
+	(text "DESIGN NOTE:\nUp to four banks on the same voltage \ncan share one 47 µF \n(UG483 Table 2-1, note 3). \nThree banks use +3V3, so C34 is enough.\n"
+		(exclude_from_sim no)
+		(at 240.03 127.254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left)
+		)
+		(uuid "6e09f7fe-c826-41c0-931b-826849f6ead0")
 	)
 	(text "FPGA Power"
 		(exclude_from_sim no)
@@ -5320,22 +5345,10 @@
 		(uuid "845d3940-75b6-466d-bc59-6882916a79d3")
 	)
 	(junction
-		(at 234.95 104.14)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8544e63e-cbc5-4200-a5b9-5f5fb2bb9a38")
-	)
-	(junction
 		(at 130.81 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "879a6e9d-bb44-4584-9ec3-e4ce6cc49e28")
-	)
-	(junction
-		(at 246.38 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "87ee65ef-d767-4ced-a39e-aac4d98a6df0")
 	)
 	(junction
 		(at 130.81 102.87)
@@ -5512,12 +5525,6 @@
 		(uuid "c6b65904-c4f0-44c7-b7d3-365c5e1dc9eb")
 	)
 	(junction
-		(at 234.95 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c6f0cb12-e2ae-41f2-9101-8b8cda2d56cd")
-	)
-	(junction
 		(at 130.81 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5564,12 +5571,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "da4753cd-cbc9-4741-bfb7-fa08967c498f")
-	)
-	(junction
-		(at 246.38 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dbb8a0a3-b01e-42d8-b1cc-acf3ecfb8810")
 	)
 	(junction
 		(at 200.66 64.77)
@@ -5857,16 +5858,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 96.52) (xy 248.92 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16a4737e-eea3-4b91-b247-d7747d5fc946")
-	)
-	(wire
-		(pts
 			(xy 200.66 57.15) (xy 212.09 57.15)
 		)
 		(stroke
@@ -5954,16 +5945,6 @@
 			(type default)
 		)
 		(uuid "1b1253ce-396f-46af-b7fd-d7d7c778dfdd")
-	)
-	(wire
-		(pts
-			(xy 234.95 91.44) (xy 246.38 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b9c1bc2-e03a-434b-8217-49139c9287fb")
 	)
 	(wire
 		(pts
@@ -6367,16 +6348,6 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 104.14) (xy 246.38 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44c6c798-95af-45e0-9622-102966efaca2")
-	)
-	(wire
-		(pts
 			(xy 73.66 88.9) (xy 85.09 88.9)
 		)
 		(stroke
@@ -6534,6 +6505,17 @@
 			(type default)
 		)
 		(uuid "593ac1e0-11b6-4d49-9446-7edcaae3ba6f")
+	)
+	(polyline
+		(pts
+			(xy 248.92 97.79) (xy 261.62 120.65)
+		)
+		(stroke
+			(width 0.254)
+			(type dot)
+			(color 72 72 72 1)
+		)
+		(uuid "5cb5cad2-7940-46c6-924a-1a49ed088503")
 	)
 	(wire
 		(pts
@@ -6767,16 +6749,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 83.82) (xy 248.92 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "879ed3eb-9551-49ea-a4fd-af56c16b956f")
-	)
-	(wire
-		(pts
 			(xy 199.39 43.18) (xy 196.85 43.18)
 		)
 		(stroke
@@ -6897,7 +6869,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 96.52) (xy 246.38 96.52)
+			(xy 234.95 96.52) (xy 248.92 96.52)
 		)
 		(stroke
 			(width 0)
@@ -7447,7 +7419,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 83.82) (xy 246.38 83.82)
+			(xy 234.95 83.82) (xy 248.92 83.82)
 		)
 		(stroke
 			(width 0)
@@ -8249,87 +8221,6 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/dcf06cfd-6589-4265-8cb5-6d7c797a7146"
 					(reference "#PWR042")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 246.38 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f33894a-ff46-4c07-b262-cbc4bab46a5c")
-		(property "Reference" "C41"
-			(at 249.428 85.344 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47µ 1210"
-			(at 249.428 87.884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 247.3452 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 246.38 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f24ec46c-1733-4bb0-a27f-180bd40b2223")
-		)
-		(pin "2"
-			(uuid "6c0ea51f-906d-4c0a-bedf-0345c22671a9")
-		)
-		(instances
-			(project "microphone_array_board_v1.0"
-				(path "/bc260555-0949-4146-9102-36c76c32e8e0/dcf06cfd-6589-4265-8cb5-6d7c797a7146"
-					(reference "C41")
 					(unit 1)
 				)
 			)
@@ -10807,88 +10698,6 @@
 			(project "microphone_array_board_v1.0"
 				(path "/bc260555-0949-4146-9102-36c76c32e8e0/dcf06cfd-6589-4265-8cb5-6d7c797a7146"
 					(reference "#PWR037")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 246.38 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7f8eee7e-2a29-4219-b999-db7804c59560")
-		(property "Reference" "C48"
-			(at 250.19 99.0599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "47µ 1210"
-			(at 250.19 101.5999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 247.3452 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 246.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1855db86-9e3d-467e-b1a6-bcda38dec6d6")
-		)
-		(pin "2"
-			(uuid "83fc2a31-282c-4c65-89ae-51befb6c338a")
-		)
-		(instances
-			(project "microphone_array_board_v1.0"
-				(path "/bc260555-0949-4146-9102-36c76c32e8e0/dcf06cfd-6589-4265-8cb5-6d7c797a7146"
-					(reference "C48")
 					(unit 1)
 				)
 			)

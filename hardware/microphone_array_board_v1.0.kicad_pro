@@ -469,6 +469,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -566,8 +567,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Default",
@@ -798,7 +799,7 @@
         "uuid": "bc260555-0949-4146-9102-36c76c32e8e0"
       }
     ],
-    "used_designators": "#PWR1-167,Y1-2,X1,P1,FB1-4,L1-3,Q1,J1-4,SW1,TP1-8,TP48-53,TP56-57,R1-66,C1-77,U1-8,D1-6,D9-15,#FLG1-8,MK1-8",
+    "used_designators": "#FLG1-8,#PWR1-167,C1-77,D1-6,D9-15,FB1-4,J1-4,L1-3,MK1-8,P1,Q1,R1-66,SW1,TP1-8,TP48-53,TP56-57,U1-8,X1,Y1-2",
     "variants": []
   },
   "sheets": [

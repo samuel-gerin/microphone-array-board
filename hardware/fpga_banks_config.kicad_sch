@@ -7571,10 +7571,6 @@
 		(uuid "776e90d6-8471-4002-883e-99982f359b58")
 	)
 	(no_connect
-		(at 144.78 139.7)
-		(uuid "7a9032b5-635e-4607-97fd-30f9fe676c0d")
-	)
-	(no_connect
 		(at 243.84 163.83)
 		(uuid "7d632b65-9f73-4907-bfd5-2df972e1a666")
 	)
@@ -8637,6 +8633,16 @@
 			(type default)
 		)
 		(uuid "659c9bd2-3943-4973-99a5-0ac5c23b5604")
+	)
+	(wire
+		(pts
+			(xy 144.78 139.7) (xy 132.08 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6af2691a-1881-41d0-a01f-18d7dd515809")
 	)
 	(wire
 		(pts
@@ -11433,6 +11439,17 @@
 		)
 		(uuid "e66c07d9-93ea-42d5-8971-611209028e3e")
 	)
+	(hierarchical_label "POWER_GOOD"
+		(shape input)
+		(at 132.08 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fa1a8f40-166a-4bf0-b219-11e43d14e4cc")
+	)
 	(hierarchical_label "FT_CLK_60M"
 		(shape input)
 		(at 256.54 247.65 0)
@@ -11557,7 +11574,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 58.42 270.51 0)
 			(hide yes)
 			(show_name no)
@@ -14335,7 +14352,7 @@
 				)
 			)
 		)
-		(property "Value" "200"
+		(property "Value" "330"
 			(at 142.24 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14826,7 +14843,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "1k"
 			(at 133.604 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15076,7 +15093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 58.42 261.62 0)
 			(hide yes)
 			(show_name no)
@@ -16328,7 +16345,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 58.42 254 0)
 			(hide yes)
 			(show_name no)
@@ -16561,7 +16578,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_RJ:RJ45_Abracon_ARJP11A-MA_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x06_P2.00mm_Vertical_SMD"
 			(at 369.57 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -16673,7 +16690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
 			(at 58.42 246.38 0)
 			(hide yes)
 			(show_name no)
@@ -17580,7 +17597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-24_W7.62mm"
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVPBF"
 			(at 97.79 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -17896,7 +17913,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_CSP:Xilinx_CSG48_7.0x7.0mm_Layout7x7_P0.8mm"
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x07_P2.00mm_Vertical_SMD"
 			(at 381 220.98 0)
 			(hide yes)
 			(show_name no)
