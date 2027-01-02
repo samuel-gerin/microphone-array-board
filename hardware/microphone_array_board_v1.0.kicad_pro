@@ -601,6 +601,10 @@
       {
         "netclass": "+1V8",
         "pattern": "+1V8_MIC"
+      },
+      {
+        "netclass": "+5V",
+        "pattern": "Net-(D10-K)"
       }
     ]
   },

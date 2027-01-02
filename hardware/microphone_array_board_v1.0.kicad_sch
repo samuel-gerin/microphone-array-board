@@ -627,9 +627,9 @@
 		)
 		(uuid "9217fdf5-e254-4e3b-9e01-0ce7322da7da")
 	)
-	(text "designed for SIL 1 (IEC 61508-2) and EMC validation"
+	(text "designed for SIL 1 (IEC 61508-2) and EMC validation\nwith the possibility to make it SIL 2 later"
 		(exclude_from_sim no)
-		(at 75.184 35.56 0)
+		(at 35.052 36.83 0)
 		(effects
 			(font
 				(size 1.905 1.905)
@@ -637,10 +637,11 @@
 				(bold yes)
 				(color 132 0 0 1)
 			)
+			(justify left)
 		)
 		(uuid "b765b664-b424-4622-bbf9-2fa027f24cdf")
 	)
-	(text "TO DO\n\n- electornic fuse\n- powergood signal to FPGA to check if rails are up\n- piezzo sounder for mic test\n- Design must be according to IEC 61508-2 and be able to have EMC/EMI certification\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
+	(text "TO DO\n\n- piezzo sounder for mic test\n- Design must be according to IEC 61508-2 and be able to have EMC/EMI certification\n\nPOWER DISTRIBUTION\n[ ] Current per rail from Xilinx Power Estimator\n\nBEFORE LAYOUT\n[ ] Enter pinout in Vivado and check it\n[ ] Check FPGA symbol and footprint against UG475\n[ ] Check JLCPCB design rules for 0.8 mm BGA\n[ ] Choose layer stackup"
 		(exclude_from_sim no)
 		(at 194.31 96.52 0)
 		(effects
