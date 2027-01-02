@@ -10846,7 +10846,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 149.86 102.87 0)
 			(hide yes)
 			(show_name no)
